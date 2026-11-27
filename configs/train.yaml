@@ -14,12 +14,23 @@ model_kwargs:
 
 label_setup: ordinal             # ordinal | regression
 
-# Regression target ("edit magnitude"). PLACEHOLDER until the team agrees on a
-# definition: img2img strength and inpainting mask area are on different scales,
-# and classical / IP2P edits have no continuous magnitude yet, so they are left out.
+# Regression target ("edit magnitude").
+#   lpips     LPIPS between the image and its source photo, measured the same
+#             way for every class (scripts/compute_lpips.py writes lpips_file).
+#   strength  old placeholder: img2img strength / inpainting mask area as the
+#             target; classical and IP2P images have neither and are dropped.
 regression:
-  continuous_classes: [light_ai, heavy_ai]   # target = strength, else mask_area
-  fixed_targets: {real: 0.0, vae_only: 0.0}
+  target: lpips
+  lpips_file: data/processed/lpips.csv
+  continuous_classes: [light_ai, heavy_ai]   # used by target: strength only
+  fixed_targets: {real: 0.0, vae_only: 0.0}  # used by target: strength only
+
+# Which images are used (same for every detector).
+filters:
+  drop_failed_checks: true       # IP2P images that failed their check on every attempt
+  require_all_classes: true      # photos missing a class (no classical edit passed its filter)
+sampling:
+  one_per_class: true            # per epoch, one random image per (photo, class); see train.py
 
 seed: 0
 epochs: 10

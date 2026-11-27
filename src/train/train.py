@@ -8,9 +8,16 @@ Label setups:
               (cumulative-link / CORAL-style); prediction = number of outputs > 0.5.
   regression  one output, MSE on the edit-magnitude target (see add_targets).
 
+Data (config `filters` and `sampling`, see src/data/dataset.py): images that
+failed their generation check and photos without every class are dropped. With
+sampling.one_per_class, each training epoch uses one randomly chosen image per
+(photo, class), and the per-epoch val metrics that pick the checkpoint use a
+fixed one-per-class subset of val, so no class outweighs another.
+
 Writes to <out_root>/<run_name>/: config.yaml (resolved), metrics.jsonl (one line
 per epoch), best.pt (lowest val loss), predictions_{val,test}.csv. The
-prediction CSVs are the input to the shared evaluation code.
+prediction CSVs cover EVERY val / test image (not the balanced subset) and are
+the input to the shared evaluation code.
 """
 
 import argparse
@@ -26,7 +33,8 @@ import yaml
 from torch.utils.data import DataLoader
 
 from src.data.contract import CLASSES
-from src.data.dataset import EditDataset, add_targets, load_metadata
+from src.data.dataset import (EditDataset, OnePerClassSampler, add_targets, apply_filters,
+                              load_metadata, one_per_class)
 from src.models import build_model
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -78,16 +86,26 @@ def evaluate(model, loader, cfg, device):
 
 
 def make_loaders(df, data_root, cfg):
-    g = torch.Generator().manual_seed(cfg["seed"])
+    """train / val / test loaders, plus `select`: the val set used each epoch to
+    pick the checkpoint (a fixed one-per-class subset when sampling is on)."""
+    balanced = cfg.get("sampling", {}).get("one_per_class", False)
+    kw = dict(batch_size=cfg["batch_size"], num_workers=cfg["num_workers"],
+              pin_memory=torch.cuda.is_available())
     loaders = {}
     for split in ("train", "val", "test"):
-        part = df[df["split"] == split]
+        part = df[df["split"] == split].reset_index(drop=True)
         if part.empty:
             raise ValueError(f"no images in split {split!r}; is the metadata too small?")
-        ds = EditDataset(part, data_root)
-        loaders[split] = DataLoader(ds, batch_size=cfg["batch_size"], shuffle=split == "train",
-                                    num_workers=cfg["num_workers"], generator=g,
-                                    pin_memory=torch.cuda.is_available())
+        if split == "train" and balanced:
+            loaders[split] = DataLoader(EditDataset(part, data_root),
+                                        sampler=OnePerClassSampler(part, cfg["seed"]), **kw)
+        else:
+            g = torch.Generator().manual_seed(cfg["seed"])
+            loaders[split] = DataLoader(EditDataset(part, data_root), shuffle=split == "train",
+                                        generator=g, **kw)
+        if split == "val":
+            sel = one_per_class(part, cfg["seed"]) if balanced else part
+            loaders["select"] = DataLoader(EditDataset(sel, data_root), **kw)
     return loaders
 
 
@@ -102,10 +120,13 @@ def main():
     seed_everything(cfg["seed"])
     device = "cuda" if torch.cuda.is_available() else "cpu"
 
-    df = add_targets(load_metadata([ROOT / p for p in cfg["metadata"]]), cfg)
+    df = apply_filters(load_metadata([ROOT / p for p in cfg["metadata"]]), cfg.get("filters", {}))
+    df = add_targets(df, cfg)
     loaders = make_loaders(df, ROOT / data_cfg["data_root"], cfg)
     counts = df.groupby(["split", "class"]).size().unstack(fill_value=0)
-    print(f"{len(df)} images\n{counts}")
+    print(f"{len(df)} images from {df['source_id'].nunique()} photos\n{counts}")
+    print(f"per epoch: {len(loaders['train'].sampler)} train images, "
+          f"{len(loaders['select'].dataset)} val images for checkpoint selection")
 
     run_dir = ROOT / cfg["out_root"] / cfg["run_name"]
     run_dir.mkdir(parents=True, exist_ok=True)
@@ -128,7 +149,7 @@ def main():
                 loss.backward()
                 opt.step()
                 total, n = total + loss.item() * len(y), n + len(y)
-            val, _ = evaluate(model, loaders["val"], cfg, device)
+            val, _ = evaluate(model, loaders["select"], cfg, device)
             rec = {"epoch": epoch, "train_loss": total / n, **{f"val_{k}": v for k, v in val.items()}}
             print(json.dumps(rec))
             log.write(json.dumps(rec) + "\n")

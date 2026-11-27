@@ -7,12 +7,15 @@ where generator artifacts live, would otherwise be swamped by the DC term.
 """
 
 import math
+from pathlib import Path
 
 import torch
 import torch.nn as nn
 from torchvision.models import ResNet50_Weights, resnet50
 
 from src.models import register
+
+ROOT = Path(__file__).resolve().parents[2]
 
 
 def dct_matrix(n: int) -> torch.Tensor:
@@ -25,21 +28,37 @@ def dct_matrix(n: int) -> torch.Tensor:
 
 
 class DCTResNet50(nn.Module):
-    def __init__(self, num_outputs: int, size: int = 256, pretrained: bool = True):
+    """stats: path (relative to the repo) to per-coefficient mean / std of the
+    log-DCT over the training split, from scripts/compute_dct_stats.py. With it,
+    every coefficient is standardized separately, as in Frank et al.; this
+    removes the average spectrum (which falls steeply with frequency and would
+    otherwise dominate the input). Without it, the input is only normalized per
+    channel by a BatchNorm layer."""
+
+    def __init__(self, num_outputs: int, size: int = 256, pretrained: bool = True,
+                 stats: str | None = None):
         super().__init__()
         self.register_buffer("D", dct_matrix(size), persistent=False)
-        # Normalizes log-DCT values per channel with running train-set statistics.
-        # Frank et al. standardize per coefficient instead; worth comparing later.
-        self.input_norm = nn.BatchNorm2d(3)
+        if stats:
+            st = torch.load(ROOT / stats, map_location="cpu")
+            self.register_buffer("mean", st["mean"])
+            self.register_buffer("std", st["std"])
+            self.input_norm = None
+        else:
+            self.input_norm = nn.BatchNorm2d(3)
         self.backbone = resnet50(weights=ResNet50_Weights.IMAGENET1K_V2 if pretrained else None)
         self.backbone.fc = nn.Linear(self.backbone.fc.in_features, num_outputs)
 
-    def forward(self, x):
+    def log_dct(self, x):
         z = self.D @ (x * 255) @ self.D.T
-        z = torch.log(z.abs() + 1e-3)
-        return self.backbone(self.input_norm(z))
+        return torch.log(z.abs() + 1e-3)
+
+    def forward(self, x):
+        z = self.log_dct(x)
+        z = (z - self.mean) / self.std if self.input_norm is None else self.input_norm(z)
+        return self.backbone(z)
 
 
 @register("dct_resnet50")
-def build(num_outputs: int, size: int = 256, pretrained: bool = True):
-    return DCTResNet50(num_outputs, size, pretrained)
+def build(num_outputs: int, size: int = 256, pretrained: bool = True, stats: str | None = None):
+    return DCTResNet50(num_outputs, size, pretrained, stats)

@@ -1,0 +1,42 @@
+# Held-out editor (Person B): the same edits as configs/diffusion.yaml, made
+# with SDXL instead of SD 1.5. No detector is trained on these; they test
+# whether a detector trained on SD 1.5 edits generalizes to another model.
+# Test-split photos only. Seeds, strength / mask ranges, prompt, working size,
+# output size and JPEG quality are the same as the main set.
+#
+#   python scripts/generate_diffusion.py --config configs/diffusion_heldout.yaml
+
+data_config: configs/data.yaml
+seed: 0
+num_sources: 5000
+splits: [test]
+out_dir: processed/heldout_sdxl
+metadata: processed/metadata_heldout_sdxl.csv
+
+# SDXL is trained at 1024 px; at the 512 working size heavy img2img and
+# inpainting come out garbled. The 512 working image is upsampled to this side
+# for the edit, then standardized to the shared output size like every image.
+edit_size: 1024
+
+editor: sdxl
+models:
+  img2img: stabilityai/stable-diffusion-xl-base-1.0          # also the VAE-only control
+  inpaint: diffusers/stable-diffusion-xl-1.0-inpainting-0.1
+
+prompt: "a photo of a {label}"
+num_inference_steps: 50
+guidance_scale: 7.5
+
+edits:
+  vae:
+    class: vae_only
+  img2img_light:
+    class: light_ai
+    strength: [0.1, 0.3]
+  img2img_heavy:
+    class: heavy_ai
+    strength: [0.6, 0.9]
+  inpaint:
+    class: heavy_ai
+    mask_area: [0.3, 0.6]
+    mask_aspect: [0.5, 2.0]

@@ -7,7 +7,7 @@
 
 data_config: configs/data.yaml
 seed: 0
-num_sources: 200                 # first N usable images of data/manifest_real.csv (small batch)
+num_sources: 5000                # first N usable images of data/manifest_real.csv (5000 = all 4850 usable)
 out_dir: processed/diffusion     # relative to data_root
 metadata: processed/metadata_diffusion.csv
 
@@ -19,9 +19,10 @@ matched:
   out_dir: processed/matched
   metadata: processed/metadata_matched_ip2p.csv
 
-models:
-  sd15: stable-diffusion-v1-5/stable-diffusion-v1-5
-  sd15_inpaint: stable-diffusion-v1-5/stable-diffusion-inpainting
+editor: sd15                     # written to the metadata `editor` column (IP2P rows say ip2p)
+models:                          # one pipeline per role
+  img2img: stable-diffusion-v1-5/stable-diffusion-v1-5      # also the VAE-only control
+  inpaint: stable-diffusion-v1-5/stable-diffusion-inpainting
   ip2p: timbrooks/instruct-pix2pix
 
 prompt: "a photo of a {label}"   # {label} = ImageNet class name of the source image

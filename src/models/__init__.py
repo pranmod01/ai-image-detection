@@ -26,3 +26,4 @@ def build_model(name, **kwargs):
 
 # Importing a detector module registers it. Add yours here.
 from src.models import dct_resnet50  # noqa: E402,F401
+from src.models import rgb_resnet50  # noqa: E402,F401

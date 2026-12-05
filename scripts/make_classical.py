@@ -1,4 +1,4 @@
-"""Step 8: generate the full classical-edit set (and the matching real set).
+"""Generate the full classical-edit set (and the matching real set).
 
 For every source image in the manifest (skipping tiny ones):
 
@@ -58,7 +58,8 @@ WORKING = PP.get("working_size", 512)
 SIZE, QUALITY = PP["size"], PP["jpeg_quality"]
 MIN_SHORT_SIDE = PP.get("min_short_side", 256)
 
-CLASSICAL_COLS = METADATA_COLUMNS + ["lpips", "ssim", "attempt"]   # params is already a contract column
+CLASSICAL_COLS = METADATA_COLUMNS + [c for c in ("params", "lpips", "ssim", "attempt")
+                                     if c not in METADATA_COLUMNS]
 DROPPED_COLS = ["source_id", "split", "best_lpips", "attempts"]
 
 

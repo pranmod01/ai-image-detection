@@ -1,0 +1,43 @@
+# Shared training config. One file per run: copy this, change `model` /
+# `label_setup` / `run_name`. The resolved config is saved in the run directory.
+
+run_name: blockdct_resnet50_aug_signed_ordinal
+data_config: configs/data.yaml
+metadata:                        # pipeline CSVs to train on (paths relative to the repo)
+  - data/processed/metadata_real.csv
+  - data/processed/metadata_classical.csv
+  - data/processed/metadata_diffusion.csv
+
+model: blockdct_resnet50             # any name registered in src/models
+model_kwargs:
+  pretrained: true
+  augment: true
+  signed: true
+
+label_setup: ordinal             # ordinal | regression
+
+# Regression target ("edit magnitude").
+#   lpips     LPIPS between the image and its source photo, measured the same
+#             way for every class (scripts/compute_lpips.py writes lpips_file).
+#   strength  old placeholder: img2img strength / inpainting mask area as the
+#             target; classical and IP2P images have neither and are dropped.
+regression:
+  target: lpips
+  lpips_file: data/processed/lpips.csv
+  continuous_classes: [light_ai, heavy_ai]   # used by target: strength only
+  fixed_targets: {real: 0.0, vae_only: 0.0}  # used by target: strength only
+
+# Which images are used (same for every detector).
+filters:
+  drop_failed_checks: true       # IP2P images that failed their check on every attempt
+  require_all_classes: true      # photos missing a class (no classical edit passed its filter)
+sampling:
+  one_per_class: true            # per epoch, one random image per (photo, class); see train.py
+
+seed: 0
+epochs: 10
+batch_size: 32
+lr: 1.0e-4
+weight_decay: 1.0e-4
+num_workers: 4
+out_root: results

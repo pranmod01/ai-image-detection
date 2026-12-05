@@ -9,6 +9,11 @@ wandb/
 # The real-image manifest IS committed so everyone can verify the same set
 !data/manifest_real.csv
 
+# Processed metadata CSVs are committed too (small); images stay local
+!data/processed/
+data/processed/*
+!data/processed/*.csv
+
 # Python
 __pycache__/
 *.py[cod]

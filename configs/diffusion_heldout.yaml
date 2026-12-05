@@ -19,6 +19,9 @@ metadata: processed/metadata_heldout_sdxl.csv
 edit_size: 1024
 
 editor: sdxl
+# Added to image_id in the metadata only (file names and seeds keep the main
+# set's ids), so held-out ids are unique across all metadata files.
+id_suffix: "__sdxl"
 models:
   img2img: stabilityai/stable-diffusion-xl-base-1.0          # also the VAE-only control
   inpaint: diffusers/stable-diffusion-xl-1.0-inpainting-0.1

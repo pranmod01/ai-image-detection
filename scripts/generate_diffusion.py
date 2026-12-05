@@ -289,9 +289,14 @@ def main():
         matched_dir = data_root / matched["out_dir"]
         matched_dir.mkdir(parents=True, exist_ok=True)
 
+    # A second editor reuses the main set's file names and seeds (so each photo
+    # gets the same strength / mask), but its metadata ids must not collide with
+    # the main set's: lpips.csv and the metadata loader key on image_id.
+    id_suffix = cfg.get("id_suffix", "")
+
     def make_row(image_id, s, path, cls, fields, params):
         return {
-            "image_id": image_id,
+            "image_id": image_id + id_suffix,
             "source_id": s["source_id"],
             "path": str(path.relative_to(data_root)),
             "class": cls,

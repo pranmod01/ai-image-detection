@@ -4,7 +4,8 @@ Every detector takes [0, 1] RGB tensors (B x 3 x H x W) and does its own
 input normalization.
 
   rgb_resnet50   Person A
-  dct_resnet50   Person B
+  dct_resnet50   Person B (full-image DCT)
+  blockdct_resnet50, highpass_resnet50   Person B
   clip_probe     Person C
 """
 
@@ -26,4 +27,6 @@ def build_model(name, **kwargs):
 
 # Importing a detector module registers it. Add yours here.
 from src.models import dct_resnet50  # noqa: E402,F401
+from src.models import blockdct_resnet50  # noqa: E402,F401
+from src.models import highpass_resnet50  # noqa: E402,F401
 from src.models import rgb_resnet50  # noqa: E402,F401

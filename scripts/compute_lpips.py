@@ -36,7 +36,8 @@ sys.path.insert(0, str(ROOT))
 
 DATA = ROOT / yaml.safe_load(open(ROOT / "configs" / "data.yaml"))["data_root"]
 DEFAULT_METADATA = ["metadata_real.csv", "metadata_classical.csv", "metadata_diffusion.csv",
-                    "metadata_matched_ip2p.csv", "metadata_matched_classical.csv"]
+                    "metadata_matched_ip2p.csv", "metadata_matched_classical.csv",
+                    "metadata_heldout_sdxl.csv"]
 
 
 class Pairs(Dataset):

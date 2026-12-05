@@ -1,0 +1,26 @@
+# Quick CPU check of the RGB model on a tiny subset (not a real result).
+# Make the subset first:  python scripts/make_smoke_subset.py
+
+run_name: rgb_smoke
+data_config: configs/data.yaml
+metadata:
+  - data/scratch/smoke/metadata_real.csv
+  - data/scratch/smoke/metadata_classical.csv
+
+model: rgb_resnet50
+model_kwargs:
+  pretrained: true
+
+label_setup: ordinal
+
+regression:
+  continuous_classes: [light_ai, heavy_ai]
+  fixed_targets: {real: 0.0, vae_only: 0.0}
+
+seed: 0
+epochs: 1
+batch_size: 8
+lr: 1.0e-4
+weight_decay: 1.0e-4
+num_workers: 0
+out_root: results/smoke

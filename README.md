@@ -28,6 +28,29 @@ The first person to run the full download commits `data/manifest_real.csv`.
 After that, everyone's download is checked against it automatically. You can
 also run `python scripts/download_imagenet.py --verify` at any time.
 
+### CLIP linear probe (`clip_probe`)
+
+Needs `open_clip_torch` (in `requirements.txt`). It is imported only when a
+`clip_probe` model is built, so the other detectors work without it. The
+pretrained weights (ViT-L-14/openai, ~900 MB) download on first use to the
+Hugging Face cache; on Insomnia, set `HF_HOME` (or `model_kwargs.cache_dir`)
+to group storage to stay under the home quota. Compute nodes may have no
+internet, so run the smoke test once on a login node to cache the weights.
+
+```bash
+# wiring only, random weights, no download (CPU is fine)
+python scripts/smoke_test_model.py --model clip_probe \
+    --model-kwargs '{"arch": "ViT-B-32", "pretrained": null}' --trainable-prefix head
+# real weights, as used for training
+python scripts/smoke_test_model.py --model clip_probe --trainable-prefix head
+# train
+python -m src.train.train --config configs/runs/clip_probe_ordinal.yaml
+python -m src.train.train --config configs/runs/clip_probe_regression.yaml
+```
+
+`scripts/smoke_test_model.py` works for any registered detector (e.g.
+`--model dct_resnet50 --model-kwargs '{"pretrained": false}'`).
+
 ## Layout
 
 ```

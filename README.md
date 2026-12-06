@@ -51,6 +51,33 @@ python -m src.train.train --config configs/runs/clip_probe_regression.yaml
 `scripts/smoke_test_model.py` works for any registered detector (e.g.
 `--model dct_resnet50 --model-kwargs '{"pretrained": false}'`).
 
+### Evaluation (`src/eval`)
+
+Scores every run the same way from its prediction CSVs alone (no GPU, no
+images; needs only pandas, scikit-learn, matplotlib). Put each run folder
+(`config.yaml` + `predictions_*.csv`, as written by `train.py` / `predict.py`)
+under `results/`, then:
+
+```bash
+python -m src.eval.evaluate --runs results/*      # or list run folders
+python scripts/eval_selftest.py                   # checks the eval code on fake runs
+```
+
+How each prediction file is used, by name:
+
+| File | Evaluated as |
+|---|---|
+| `predictions_test.csv`, `_val` | main metrics + VAE-only control + confusion matrix |
+| `predictions_*heldout*.csv` | held-out editor vs. the same photos' SD 1.5 test images (reals come from `predictions_test.csv`) |
+| `predictions_*matched*.csv` | PIL vs. IP2P lighting pairs, test split only |
+
+Outputs: `<run>/eval/` (per-file JSON, per-class/edit-type CSV, confusion
+plot, matched pairs) and `results/summary.csv` (one row per run and file, the
+report's comparison table). Score the held-out and matched sets first with
+`src/train/predict.py` (`--name heldout_sdxl`, `--name matched --split test`).
+Off-the-shelf baselines write a `score` column (higher = more edited) instead of
+`out_k` and get binary and ranking metrics only.
+
 ## Layout
 
 ```

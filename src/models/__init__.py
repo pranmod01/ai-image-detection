@@ -30,3 +30,4 @@ from src.models import dct_resnet50  # noqa: E402,F401
 from src.models import blockdct_resnet50  # noqa: E402,F401
 from src.models import highpass_resnet50  # noqa: E402,F401
 from src.models import rgb_resnet50  # noqa: E402,F401
+from src.models import clip_probe  # noqa: E402,F401  (open_clip imported lazily)

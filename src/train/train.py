@@ -118,7 +118,13 @@ def main():
     cfg = yaml.safe_load(open(args.config))
     data_cfg = yaml.safe_load(open(ROOT / cfg["data_config"]))
     seed_everything(cfg["seed"])
-    device = "cuda" if torch.cuda.is_available() else "cpu"
+    if torch.cuda.is_available():
+        device = "cuda"
+    elif getattr(torch.backends, "mps", None) and torch.backends.mps.is_available():
+        device = "mps"   # Apple-silicon GPU, as in predict.py; CUDA machines are unaffected
+    else:
+        device = "cpu"
+    print(f"device: {device}")
 
     df = apply_filters(load_metadata([ROOT / p for p in cfg["metadata"]]), cfg.get("filters", {}))
     df = add_targets(df, cfg)

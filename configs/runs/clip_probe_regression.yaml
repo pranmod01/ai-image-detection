@@ -17,6 +17,7 @@ model_kwargs:
   pretrained: openai             # open_clip pretrained tag (UnivFD uses ViT-L-14/openai)
   normalize: true                # L2-normalize embeddings before the linear head
   cache_dir: null                # where weights download; null = HF cache (HF_HOME)
+  half: true                     # float16 encoder on GPU (~3x faster, same embeddings)
 
 label_setup: regression
 

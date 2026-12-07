@@ -1,0 +1,50 @@
+{
+ "run": "highpass_resnet50_regression_from_ordinal",
+ "model": "highpass_resnet50",
+ "kind": "regression",
+ "n_pairs": 2804,
+ "frac_ai_higher_level": 0.9126248216833096,
+ "frac_ai_higher_edit": 0.9126248216833096,
+ "mean_level_diff": 0.07512363959062536,
+ "auroc_ai_vs_pil": 0.8181946872309986,
+ "mean_lpips_pil": 0.031191333808844507,
+ "mean_lpips_ai": 0.11071633380884449,
+ "by_edit": {
+  "brightness_down": {
+   "n_pairs": 723,
+   "frac_ai_higher_level": 0.9377593360995851,
+   "frac_ai_higher_edit": 0.9377593360995851,
+   "mean_level_diff": 0.08220961062722615,
+   "auroc_ai_vs_pil": 0.8493004979635719,
+   "mean_lpips_pil": 0.024816735822959894,
+   "mean_lpips_ai": 0.11217136929460582
+  },
+  "brightness_up": {
+   "n_pairs": 693,
+   "frac_ai_higher_level": 0.8816738816738817,
+   "frac_ai_higher_edit": 0.8816738816738817,
+   "mean_level_diff": 0.06801399508541127,
+   "auroc_ai_vs_pil": 0.7923993594989265,
+   "mean_lpips_pil": 0.03288138528138529,
+   "mean_lpips_ai": 0.09839379509379509
+  },
+  "white_balance_down": {
+   "n_pairs": 720,
+   "frac_ai_higher_level": 0.9180555555555555,
+   "frac_ai_higher_edit": 0.9180555555555555,
+   "mean_level_diff": 0.07652831676581945,
+   "auroc_ai_vs_pil": 0.8219290123456788,
+   "mean_lpips_pil": 0.034772916666666674,
+   "mean_lpips_ai": 0.10788347222222221
+  },
+  "white_balance_up": {
+   "n_pairs": 668,
+   "frac_ai_higher_level": 0.9116766467065869,
+   "frac_ai_higher_edit": 0.9116766467065869,
+   "mean_level_diff": 0.07331594350755838,
+   "auroc_ai_vs_pil": 0.8070520635375955,
+   "mean_lpips_pil": 0.03247709580838323,
+   "mean_lpips_ai": 0.12497859281437125
+  }
+ }
+}

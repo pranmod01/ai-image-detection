@@ -1,0 +1,27 @@
+{
+ "run": "highpass_resnet50_regression_from_ordinal",
+ "model": "highpass_resnet50",
+ "kind": "regression",
+ "n": 5270,
+ "classes": {
+  "heavy_ai": 1518,
+  "light_ai": 1475,
+  "real": 759,
+  "classical": 759,
+  "vae_only": 759
+ },
+ "mae": 0.09422670950880606,
+ "rmse": 0.13635606558821056,
+ "spearman_target": 0.6062715113228939,
+ "auroc_edited": 0.7775983987611603,
+ "spearman_level": 0.604129477278291,
+ "spearman_lpips": 0.6062715113228939,
+ "spearman_lpips_edited": 0.5693272061873973,
+ "vae_control": {
+  "n_real": 759,
+  "n_vae": 759,
+  "auroc_real_vs_vae": 0.7205392991610555,
+  "mean_level_score_real": 0.060079714286052695,
+  "mean_level_score_vae": 0.11745024938924373
+ }
+}

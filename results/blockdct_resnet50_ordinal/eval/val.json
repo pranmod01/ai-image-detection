@@ -1,0 +1,76 @@
+{
+ "run": "blockdct_resnet50_ordinal",
+ "model": "blockdct_resnet50",
+ "kind": "ordinal",
+ "n": 5270,
+ "classes": {
+  "heavy_ai": 1518,
+  "light_ai": 1475,
+  "real": 759,
+  "classical": 759,
+  "vae_only": 759
+ },
+ "acc": 0.32447817836812143,
+ "balanced_acc": 0.3481531899689601,
+ "mae_levels": 1.043833017077799,
+ "off_by_one_acc": 0.7239089184060721,
+ "confusion": [
+  [
+   71,
+   491,
+   138,
+   53,
+   6
+  ],
+  [
+   41,
+   581,
+   98,
+   34,
+   5
+  ],
+  [
+   5,
+   251,
+   262,
+   226,
+   15
+  ],
+  [
+   4,
+   316,
+   487,
+   634,
+   34
+  ],
+  [
+   9,
+   394,
+   476,
+   477,
+   162
+  ]
+ ],
+ "auroc_edited": 0.7528962287764442,
+ "binary_acc": 0.8582542694497154,
+ "binary_balanced_acc": 0.5402324985710526,
+ "spearman_level": 0.4558514393993705,
+ "spearman_lpips": 0.4154466238596229,
+ "spearman_lpips_edited": 0.31417047001675136,
+ "vae_control": {
+  "n_real": 759,
+  "n_vae": 759,
+  "auroc_real_vs_vae": 0.7495039760033745,
+  "mean_level_score_real": 1.3461358957584382,
+  "mean_level_score_vae": 2.001732622393009,
+  "flagged_edited_real": 0.9064558629776021,
+  "flagged_edited_vae": 0.9934123847167325,
+  "vae_pred_level_dist": {
+   "0": 0.006587615283267457,
+   "1": 0.33069828722002637,
+   "2": 0.3451910408432148,
+   "3": 0.2977602108036891,
+   "4": 0.019762845849802372
+  }
+ }
+}

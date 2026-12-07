@@ -36,7 +36,8 @@ OPENAI_STD = (0.26862954, 0.26130258, 0.27577711)
 
 class CLIPProbe(nn.Module):
     def __init__(self, num_outputs: int, arch: str = "ViT-L-14", pretrained="openai",
-                 normalize: bool = True, cache_dir: str | None = None, half: bool = True):
+                 normalize: bool = True, cache_dir: str | None = None, half: bool = True,
+                 feature_scale: float | None = None):
         super().__init__()
         import open_clip
 
@@ -64,7 +65,16 @@ class CLIPProbe(nn.Module):
         # Run the frozen encoder in float16 on a GPU (CUDA or Apple MPS): ~3x faster,
         # embeddings match float32 to cosine similarity > 0.9999. The head stays float32.
         self.half = half
-        self.head = nn.Linear(self.encoder.output_dim, num_outputs)
+        # Unit-length embeddings have tiny coordinates (~1/sqrt(D) = 0.036 for D=768),
+        # so a linear head on them needs very large weights and learns very slowly
+        # at the shared learning rate. Scaling by sqrt(D) puts each coordinate at
+        # ~1 (the same role as CLIP's own logit scale). Default: sqrt(D) when
+        # normalizing, else 1.
+        dim = self.encoder.output_dim
+        if feature_scale is None:
+            feature_scale = dim ** 0.5 if normalize else 1.0
+        self.feature_scale = float(feature_scale)
+        self.head = nn.Linear(dim, num_outputs)
 
     def train(self, mode: bool = True):
         """train.py calls model.train() every epoch; only the head may switch
@@ -89,11 +99,12 @@ class CLIPProbe(nn.Module):
         return F.normalize(z, dim=-1) if self.normalize else z
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
-        return self.head(self.embed(x))
+        return self.head(self.embed(x) * self.feature_scale)
 
 
 @register("clip_probe")
 def build(num_outputs: int, arch: str = "ViT-L-14", pretrained="openai",
-          normalize: bool = True, cache_dir: str | None = None, half: bool = True):
-    return CLIPProbe(num_outputs, arch=arch, pretrained=pretrained,
-                     normalize=normalize, cache_dir=cache_dir, half=half)
+          normalize: bool = True, cache_dir: str | None = None, half: bool = True,
+          feature_scale: float | None = None):
+    return CLIPProbe(num_outputs, arch=arch, pretrained=pretrained, normalize=normalize,
+                     cache_dir=cache_dir, half=half, feature_scale=feature_scale)

@@ -1,0 +1,11 @@
+run,class,mean_pred_lpips,mean_true_lpips
+highpass_resnet50_regression,real,0.0974,0.0
+highpass_resnet50_regression,classical,0.0909,0.047
+highpass_resnet50_regression,vae_only,0.1203,0.0362
+highpass_resnet50_regression,light_ai,0.1316,0.1221
+highpass_resnet50_regression,heavy_ai,0.247,0.3817
+highpass_resnet50_regression_from_ordinal,real,0.0564,0.0
+highpass_resnet50_regression_from_ordinal,classical,0.0626,0.047
+highpass_resnet50_regression_from_ordinal,vae_only,0.1105,0.0362
+highpass_resnet50_regression_from_ordinal,light_ai,0.1317,0.1221
+highpass_resnet50_regression_from_ordinal,heavy_ai,0.2465,0.3817

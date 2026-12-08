@@ -1,0 +1,93 @@
+"""CLIP linear probe (Person C): frozen CLIP image encoder + one trainable linear layer.
+
+Input: [0, 1] RGB, B x 3 x H x W (the shared dataset's 256 x 256 standardized
+images). Inside `forward`, images are resized to CLIP's input size, normalized
+with CLIP's own mean/std, embedded by the frozen encoder, L2-normalized, and
+mapped to `num_outputs` by a linear head.
+
+Why a frozen encoder: the probe asks whether the edit classes are already
+linearly separable in CLIP's general-purpose embedding space (as in UnivFD,
+Ojha et al. 2023), so only the head is trained. That keeps it a fair contrast
+with the end-to-end trained ResNets.
+
+Works with every label setup in src/train/train.py, because the head's width
+is the `num_outputs` the training script passes in (4 for ordinal, 1 for
+regression).
+
+Requires `open_clip_torch` (in requirements.txt). It is imported only when a
+probe is built, so importing src.models never fails for the other detectors on
+a machine without it.
+
+Pretrained weights are downloaded on first use (ViT-L-14/openai is ~900 MB) to
+`cache_dir`, or to the Hugging Face cache (HF_HOME) if unset. On clusters with
+a small home quota, point either at group storage.
+"""
+
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+
+from src.models import register
+
+# CLIP's normalization constants (OpenAI CLIP). Used only if the loaded model doesn't carry its own (open_clip normally attaches them to `model.visual`).
+OPENAI_MEAN = (0.48145466, 0.4578275, 0.40821073)
+OPENAI_STD = (0.26862954, 0.26130258, 0.27577711)
+
+
+class CLIPProbe(nn.Module):
+    def __init__(self, num_outputs: int, arch: str = "ViT-L-14", pretrained="openai",
+                 normalize: bool = True, cache_dir: str | None = None):
+        super().__init__()
+        import open_clip
+
+        # The shared train.yaml uses `pretrained: true/false`; accept that too.
+        if pretrained is True:
+            pretrained = "openai"
+        elif pretrained is False:
+            pretrained = None
+
+        clip = open_clip.create_model(arch, pretrained=pretrained, cache_dir=cache_dir)
+        # Keep only the image tower; the text tower is never used.
+        self.encoder = clip.visual
+        self.encoder.requires_grad_(False)
+        self.encoder.eval()
+
+        size = getattr(self.encoder, "image_size", 224)
+        self.input_size = tuple(size) if isinstance(size, (tuple, list)) else (size, size)
+        mean = getattr(self.encoder, "image_mean", None) or OPENAI_MEAN
+        std = getattr(self.encoder, "image_std", None) or OPENAI_STD
+        # Non-persistent: constants, not weights, so they stay out of best.pt.
+        self.register_buffer("mean", torch.tensor(mean).view(1, 3, 1, 1), persistent=False)
+        self.register_buffer("std", torch.tensor(std).view(1, 3, 1, 1), persistent=False)
+
+        self.normalize = normalize
+        self.head = nn.Linear(self.encoder.output_dim, num_outputs)
+
+    def train(self, mode: bool = True):
+        """train.py calls model.train() every epoch; only the head may switch
+        mode. The encoder stays in eval so it behaves identically in training
+        and evaluation (no dropout)."""
+        super().train(mode)
+        self.encoder.eval()
+        return self
+
+    @torch.no_grad()
+    def embed(self, x: torch.Tensor) -> torch.Tensor:
+        """Frozen CLIP embedding for [0, 1] RGB images (B x D). Also used later
+        for embedding analysis and CLIP semantic distance."""
+        if x.shape[-2:] != self.input_size:
+            # Crop would cut off the image borders where an inpainted region may sit.
+            x = F.interpolate(x, size=self.input_size, mode="bicubic",
+                              align_corners=False, antialias=True).clamp(0, 1)
+        z = self.encoder((x - self.mean) / self.std).float()
+        return F.normalize(z, dim=-1) if self.normalize else z
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        return self.head(self.embed(x))
+
+
+@register("clip_probe")
+def build(num_outputs: int, arch: str = "ViT-L-14", pretrained="openai",
+          normalize: bool = True, cache_dir: str | None = None):
+    return CLIPProbe(num_outputs, arch=arch, pretrained=pretrained,
+                     normalize=normalize, cache_dir=cache_dir)

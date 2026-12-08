@@ -1,0 +1,13 @@
+run,method,set,n,mae,mae_predict_mean,pearson,spearman
+highpass_resnet50_regression,regression output,test,5139,0.1056,0.1362,0.5682,0.4565
+highpass_resnet50_regression,regression output,heldout no reals,2960,0.1199,0.1346,0.4025,0.3885
+highpass_resnet50_regression,regression output,heldout + reals,3700,0.1158,0.1342,0.4306,0.4016
+highpass_resnet50_regression,regression output,matched,5608,0.0728,0.0447,0.1842,0.2215
+highpass_resnet50_regression_from_ordinal,regression output,test,5139,0.0915,0.1362,0.6484,0.6118
+highpass_resnet50_regression_from_ordinal,regression output,heldout no reals,2960,0.1192,0.1346,0.4448,0.421
+highpass_resnet50_regression_from_ordinal,regression output,heldout + reals,3700,0.1075,0.1342,0.4777,0.4377
+highpass_resnet50_regression_from_ordinal,regression output,matched,5608,0.0534,0.0447,0.4254,0.5191
+highpass_resnet50_aug_ordinal,class probabilities x class mean LPIPS (val),test,5139,0.089,0.1362,0.6327,0.6521
+highpass_resnet50_aug_ordinal,class probabilities x class mean LPIPS (val),heldout no reals,2960,0.1213,0.1346,0.411,0.4014
+highpass_resnet50_aug_ordinal,class probabilities x class mean LPIPS (val),heldout + reals,3700,0.1068,0.1342,0.4559,0.4588
+highpass_resnet50_aug_ordinal,class probabilities x class mean LPIPS (val),matched,5608,0.0434,0.0447,0.3864,0.5867

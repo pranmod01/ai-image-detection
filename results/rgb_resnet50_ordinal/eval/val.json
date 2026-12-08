@@ -7,8 +7,8 @@
   "heavy_ai": 1518,
   "light_ai": 1475,
   "real": 759,
-  "vae_only": 759,
-  "classical": 759
+  "classical": 759,
+  "vae_only": 759
  },
  "acc": 0.6590132827324479,
  "balanced_acc": 0.642990911323999,

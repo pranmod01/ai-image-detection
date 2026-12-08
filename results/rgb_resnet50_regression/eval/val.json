@@ -1,0 +1,27 @@
+{
+ "run": "rgb_resnet50_regression",
+ "model": "rgb_resnet50",
+ "kind": "regression",
+ "n": 5270,
+ "classes": {
+  "heavy_ai": 1518,
+  "light_ai": 1475,
+  "real": 759,
+  "vae_only": 759,
+  "classical": 759
+ },
+ "mae": 0.10094022943996073,
+ "rmse": 0.1323374629451911,
+ "spearman_target": 0.5588855033001963,
+ "auroc_edited": 0.7127344108925364,
+ "spearman_level": 0.5459660714646498,
+ "spearman_lpips": 0.5588855033001963,
+ "spearman_lpips_edited": 0.5601618906608844,
+ "vae_control": {
+  "n_real": 759,
+  "n_vae": 759,
+  "auroc_real_vs_vae": 0.6104245757107073,
+  "mean_level_score_real": 0.10949690621690383,
+  "mean_level_score_vae": 0.13935829751133072
+ }
+}

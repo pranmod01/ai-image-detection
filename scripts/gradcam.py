@@ -39,9 +39,17 @@ If the metadata has a column with mask paths (relative to data_root, white =
 edited), pass --mask-col <name> to also get mask_ratio: the share of map weight
 inside the edited region, divided by the region's share of the image. 1 = no
 more attention than chance, > 1 = the model looks at the edit.
+
+Rectangular inpainting masks can instead be rebuilt from `mask_bbox` in each
+row's params JSON (fractions of the image) with --mask-from-bbox; rows without
+it (every non-inpainting edit) get no mask_ratio. --bbox-order says how the four
+numbers are ordered (default xyxy = left, top, right, bottom). Check it first:
+--check-bbox N draws the box on N inpainted images and stops; the box should sit
+on the region that was regenerated.
 """
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
@@ -119,11 +127,68 @@ def inner_concentration(cam):
     return concentration(cam[c:-c, c:-c])
 
 
-def mask_ratio(cam, mask_path, data_root):
-    m = np.asarray(Image.open(data_root / mask_path).convert("L").resize(cam.shape[::-1])) > 127
-    if not m.any() or cam.sum() == 0:
+def mask_from_file(mask_path, data_root, shape):
+    img = Image.open(data_root / mask_path).convert("L").resize(shape[::-1])
+    return np.asarray(img) > 127
+
+
+def mask_from_bbox(params, shape, order="xyxy"):
+    """Rectangle mask from params["mask_bbox"] (fractions of the image), or None."""
+    try:
+        box = json.loads(params)["mask_bbox"]
+    except (TypeError, ValueError, KeyError):
+        return None
+    if order == "xyxy":
+        x0, y0, x1, y1 = box
+    else:  # yxyx
+        y0, x0, y1, x1 = box
+    h, w = shape
+    m = np.zeros(shape, bool)
+    m[round(y0 * h):round(y1 * h), round(x0 * w):round(x1 * w)] = True
+    return m
+
+
+def get_mask(r, args, data_root, shape):
+    """The edit mask for a metadata row, in image coordinates, or None."""
+    m = None
+    if args.mask_col and isinstance(r.get(args.mask_col), str):
+        m = mask_from_file(r[args.mask_col], data_root, shape)
+    elif args.mask_from_bbox:
+        m = mask_from_bbox(r.get("params"), shape, args.bbox_order)
+    if m is not None and args.flip:
+        m = m[:, ::-1]
+    return m
+
+
+def mask_ratio(cam, m):
+    if m is None or not m.any() or cam.sum() == 0:
         return np.nan
     return float((cam[m].sum() / cam.sum()) / m.mean())
+
+
+def check_bbox(df, args, data_root, out_dir):
+    """Draw each mask_bbox on a few inpainted images, to confirm the box order."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    rows = df[df["params"].fillna("").str.contains("mask_bbox")].head(args.check_bbox)
+    if rows.empty:
+        raise ValueError("no rows with mask_bbox in the given metadata/split")
+    n = len(rows)
+    fig, axes = plt.subplots(1, n, figsize=(3 * n, 3.3), squeeze=False)
+    for ax, (_, r) in zip(axes[0], rows.iterrows()):
+        img = np.asarray(Image.open(data_root / r["path"]).convert("RGB"))
+        m = mask_from_bbox(r["params"], img.shape[:2], args.bbox_order)
+        ax.imshow(img)
+        ax.contour(m, levels=[0.5], colors="red", linewidths=2)
+        ax.set_title(r["image_id"], fontsize=7)
+        ax.axis("off")
+    fig.suptitle(f"mask_bbox drawn as {args.bbox_order}: the red box should cover "
+                 "the regenerated region", fontsize=10)
+    fig.tight_layout()
+    path = out_dir / f"bbox_check_{args.bbox_order}.png"
+    fig.savefig(path, dpi=130)
+    print(f"Wrote {path.relative_to(ROOT)}")
 
 
 def border_px(cam) -> int:
@@ -162,6 +227,12 @@ def main():
     ap.add_argument("--examples", type=int, default=4, help="example overlays per group")
     ap.add_argument("--target", choices=["edited", "level"], default="edited")
     ap.add_argument("--mask-col", help="metadata column with edit-mask paths, if any")
+    ap.add_argument("--mask-from-bbox", action="store_true",
+                    help="rebuild rectangular masks from mask_bbox in params")
+    ap.add_argument("--bbox-order", choices=["xyxy", "yxyx"], default="xyxy",
+                    help="order of the mask_bbox numbers (default left, top, right, bottom)")
+    ap.add_argument("--check-bbox", type=int, metavar="N",
+                    help="only draw mask_bbox on N inpainted images, then stop")
     ap.add_argument("--hide-border", action="store_true",
                     help="figures only: gray out the border cells (ResNet's fixed "
                          "corner response) and rescale colors to the interior")
@@ -192,6 +263,9 @@ def main():
 
     out_dir = run_dir / f"gradcam_{args.name}"
     (out_dir / "examples").mkdir(parents=True, exist_ok=True)
+    if args.check_bbox:
+        check_bbox(df, args, data_root, out_dir)
+        return
 
     rows, mean_maps, examples = [], {}, {}
     for start in range(0, len(sample), args.batch_size):
@@ -208,15 +282,18 @@ def main():
                    "concentration_inner": inner_concentration(cam),
                    "top_left_ratio": corner_ratio(cam, "tl"),
                    "top_right_ratio": corner_ratio(cam, "tr")}
-            if args.mask_col and isinstance(r.get(args.mask_col), str):
-                row["mask_ratio"] = mask_ratio(cam, r[args.mask_col], data_root)
+            m = get_mask(r, args, data_root, cam.shape) \
+                if (args.mask_col or args.mask_from_bbox) else None
+            if m is not None:
+                row["mask_ratio"] = mask_ratio(cam, m)
+                row["mask_area"] = float(m.mean())
             rows.append(row)
             acc = mean_maps.setdefault(r["group"], [np.zeros_like(cam), 0])
             acc[0] += cam
             acc[1] += 1
             ex = examples.setdefault(r["group"], [])
             if len(ex) < args.examples:
-                ex.append((img, cam, float(s)))
+                ex.append((img, cam, float(s), m))
 
     stats = pd.DataFrame(rows)
     stats.to_csv(out_dir / "cam_stats.csv", index=False)
@@ -260,10 +337,12 @@ def main():
 
     for gname, ex in examples.items():
         fig, axes = plt.subplots(2, len(ex), figsize=(2.6 * len(ex), 5.4), squeeze=False)
-        for j, (img, cam, s) in enumerate(ex):
+        for j, (img, cam, s, m) in enumerate(ex):
             axes[0, j].imshow(img)
             axes[0, j].set_title(f"score {s:.2f}", fontsize=8)
             axes[1, j].imshow(overlay(img, hide_border(cam) if args.hide_border else cam))
+            if m is not None:   # outline the edited region
+                axes[1, j].contour(m, levels=[0.5], colors="white", linewidths=1.5)
         for ax in axes.ravel():
             ax.axis("off")
         fig.suptitle(gname, fontsize=10)

@@ -7,3 +7,7 @@ highpass_resnet50_regression,highpass_resnet50,regression,heldout_sdxl,0.01,all,
 highpass_resnet50_regression,highpass_resnet50,regression,heldout_sdxl,0.01,all,lpips matched,2002,0.2158,0.1834,0.7128,,,,,2002,0.2118,0.1672,0.6852,,,,,0.0276,,,,0.0163
 highpass_resnet50_regression_from_ordinal,highpass_resnet50,regression,heldout_sdxl,0.01,all,all images,2960,0.2327,0.1842,0.8367,,,,,2960,0.1778,0.1198,0.6784,,,,,0.1583,,,,0.0644
 highpass_resnet50_regression_from_ordinal,highpass_resnet50,regression,heldout_sdxl,0.01,all,lpips matched,2002,0.2158,0.1795,0.8294,,,,,2002,0.2118,0.13,0.7042,,,,,0.1252,,,,0.0495
+rgb_resnet50_ordinal,rgb_resnet50,ordinal,heldout_sdxl,0.01,all,all images,2960,0.2327,2.916,0.9741,0.9845,0.9611,0.6409,2.9389,3032,0.1773,1.4362,0.6759,0.6349,0.3701,0.1732,1.3852,0.2982,0.3496,0.5911,0.4677,1.4799
+rgb_resnet50_ordinal,rgb_resnet50,ordinal,heldout_sdxl,0.01,all,lpips matched,2021,0.216,2.9283,0.9707,0.9817,0.956,0.6155,2.9604,2021,0.2118,1.5255,0.6947,0.6566,0.3939,0.1865,1.477,0.2761,0.3251,0.5621,0.429,1.4028
+rgb_resnet50_regression,rgb_resnet50,regression,heldout_sdxl,0.01,all,all images,2960,0.2327,0.2199,0.7614,,,,,3032,0.1773,0.1862,0.6975,,,,,0.064,,,,0.0337
+rgb_resnet50_regression,rgb_resnet50,regression,heldout_sdxl,0.01,all,lpips matched,2021,0.216,0.2155,0.7587,,,,,2021,0.2118,0.197,0.7185,,,,,0.0402,,,,0.0185

@@ -1,0 +1,35 @@
+# RGB ResNet-50, regression (target: LPIPS). Same settings as configs/train.yaml (shared):
+# only run_name, model and num_workers differ.
+
+run_name: rgb_resnet50_regression
+data_config: configs/data.yaml
+metadata:
+  - data/processed/metadata_real.csv
+  - data/processed/metadata_classical.csv
+  - data/processed/metadata_diffusion.csv
+
+model: rgb_resnet50
+model_kwargs:
+  pretrained: true
+
+label_setup: regression
+
+regression:
+  target: lpips
+  lpips_file: data/processed/lpips.csv
+  continuous_classes: [light_ai, heavy_ai]   # used by target: strength only
+  fixed_targets: {real: 0.0, vae_only: 0.0}  # used by target: strength only
+
+filters:
+  drop_failed_checks: true       # IP2P images that failed their check on every attempt
+  require_all_classes: true      # photos missing a class (no classical edit passed its filter)
+sampling:
+  one_per_class: true            # per epoch, one random image per (photo, class)
+
+seed: 0
+epochs: 10
+batch_size: 32
+lr: 1.0e-4
+weight_decay: 1.0e-4
+num_workers: 2                   # Colab has 2 CPUs (does not change results)
+out_root: results

@@ -17,7 +17,7 @@ huggingface_hub>=0.23
 # Modeling (install the torch build that matches your machine: https://pytorch.org)
 torch>=2.2
 torchvision>=0.17
-open_clip_torch>=2.24
+open_clip_torch>=2.24   # clip_probe only (Person C); imported lazily, other detectors run without it
 
 # Diffusion edits (Person B; only needed on the GPU machine that generates edits)
 diffusers>=0.27

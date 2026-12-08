@@ -7,8 +7,8 @@
   "heavy_ai": 1518,
   "light_ai": 1475,
   "real": 759,
-  "vae_only": 759,
-  "classical": 759
+  "classical": 759,
+  "vae_only": 759
  },
  "mae": 0.10094022943996073,
  "rmse": 0.1323374629451911,

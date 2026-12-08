@@ -1,0 +1,15 @@
+group,n,score,concentration,concentration_inner,top_left_ratio,top_right_ratio,mask_ratio
+classical / brightness,40,0.786,0.616,0.575,0.551,1.976,
+classical / contrast,40,0.736,0.608,0.557,0.412,1.448,
+classical / crop,40,0.861,0.583,0.527,0.67,1.238,
+classical / jpeg,40,0.868,0.562,0.526,1.704,3.33,
+classical / saturation,40,0.75,0.526,0.467,0.742,1.557,
+classical / sharpen,40,1.003,0.51,0.442,0.7,0.976,
+classical / white_balance,40,0.842,0.575,0.521,1.227,3.13,
+heavy_ai / img2img,40,3.549,0.539,0.421,0.11,0.163,
+heavy_ai / inpaint,40,3.181,0.607,0.527,0.949,0.749,1.425
+light_ai / brightness,40,2.736,0.507,0.481,0.788,1.954,
+light_ai / img2img,40,2.833,0.583,0.55,0.908,1.397,
+light_ai / white_balance,40,2.876,0.589,0.52,1.086,1.214,
+real / none,40,0.478,0.657,0.609,1.359,2.212,
+vae_only / vae,40,2.223,0.67,0.622,1.771,1.147,

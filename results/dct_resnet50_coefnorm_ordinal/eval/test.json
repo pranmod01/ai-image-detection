@@ -1,0 +1,76 @@
+{
+ "run": "dct_resnet50_coefnorm_ordinal",
+ "model": "dct_resnet50",
+ "kind": "ordinal",
+ "n": 5139,
+ "classes": {
+  "heavy_ai": 1480,
+  "light_ai": 1439,
+  "real": 740,
+  "classical": 740,
+  "vae_only": 740
+ },
+ "acc": 0.28429655575014595,
+ "balanced_acc": 0.3056492872302462,
+ "mae_levels": 1.1572290328857755,
+ "off_by_one_acc": 0.6779529091262891,
+ "confusion": [
+  [
+   35,
+   450,
+   173,
+   81,
+   1
+  ],
+  [
+   18,
+   436,
+   205,
+   80,
+   1
+  ],
+  [
+   2,
+   217,
+   311,
+   208,
+   2
+  ],
+  [
+   5,
+   316,
+   449,
+   660,
+   9
+  ],
+  [
+   19,
+   487,
+   488,
+   467,
+   19
+  ]
+ ],
+ "auroc_edited": 0.7145315581551089,
+ "binary_acc": 0.8542517999610819,
+ "binary_balanced_acc": 0.5186475120266891,
+ "spearman_level": 0.2943702228543128,
+ "spearman_lpips": 0.252904475899142,
+ "spearman_lpips_edited": 0.13304590129399224,
+ "vae_control": {
+  "n_real": 740,
+  "n_vae": 740,
+  "auroc_real_vs_vae": 0.7365741417092769,
+  "mean_level_score_real": 1.5829389283048039,
+  "mean_level_score_vae": 2.029624599699032,
+  "flagged_edited_real": 0.9527027027027027,
+  "flagged_edited_vae": 0.9972972972972973,
+  "vae_pred_level_dist": {
+   "0": 0.002702702702702703,
+   "1": 0.29324324324324325,
+   "2": 0.42027027027027025,
+   "3": 0.2810810810810811,
+   "4": 0.002702702702702703
+  }
+ }
+}

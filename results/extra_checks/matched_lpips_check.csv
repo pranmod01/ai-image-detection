@@ -1,0 +1,5 @@
+subset,n_pairs,mean_lpips_classical,mean_lpips_ip2p,frac_ip2p_higher_level_score,frac_ip2p_higher_pred
+all pairs,2804,0.0312,0.1107,0.9822,0.9251
+|LPIPS difference| < 0.02,228,0.0464,0.0532,0.9825,0.8991
+|LPIPS difference| < 0.01,94,0.0493,0.0506,0.9787,0.9149
+classical LPIPS >= IP2P LPIPS,99,0.0739,0.0512,0.9899,0.8586

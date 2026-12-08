@@ -1,0 +1,43 @@
+# CLIP linear probe (Person C), ordinal labels. Data, filters, sampling and the
+# regression target are identical to the other detectors' configs/runs/*.yaml,
+# so results are directly comparable; only the model and the learning rate differ.
+#
+#   python -m src.train.train --config configs/runs/clip_probe_ordinal.yaml
+
+run_name: clip_probe_ordinal
+data_config: configs/data.yaml
+metadata:                        # pipeline CSVs to train on (paths relative to the repo)
+  - data/processed/metadata_real.csv
+  - data/processed/metadata_classical.csv
+  - data/processed/metadata_diffusion.csv
+
+model: clip_probe
+model_kwargs:
+  arch: ViT-L-14                 # open_clip model name; ViT-B-32 for quick tests
+  pretrained: openai             # open_clip pretrained tag (UnivFD uses ViT-L-14/openai)
+  normalize: true                # L2-normalize embeddings before the linear head
+  cache_dir: null                # where weights download; null = HF cache (HF_HOME)
+
+label_setup: ordinal
+
+# Regression target (see configs/train.yaml): LPIPS to the source photo.
+regression:
+  target: lpips
+  lpips_file: data/processed/lpips.csv
+  continuous_classes: [light_ai, heavy_ai]   # used by target: strength only
+  fixed_targets: {real: 0.0, vae_only: 0.0}  # used by target: strength only
+
+# Which images are used (same for every detector).
+filters:
+  drop_failed_checks: true
+  require_all_classes: true
+sampling:
+  one_per_class: true
+
+seed: 0
+epochs: 10
+batch_size: 32
+lr: 1.0e-3                       # only the linear head trains, so higher than the ResNets' 1e-4
+weight_decay: 1.0e-4
+num_workers: 4
+out_root: results

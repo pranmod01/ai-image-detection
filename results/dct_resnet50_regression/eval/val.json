@@ -1,0 +1,27 @@
+{
+ "run": "dct_resnet50_regression",
+ "model": "dct_resnet50",
+ "kind": "regression",
+ "n": 5270,
+ "classes": {
+  "heavy_ai": 1518,
+  "light_ai": 1475,
+  "real": 759,
+  "classical": 759,
+  "vae_only": 759
+ },
+ "mae": 0.12661184780334916,
+ "rmse": 0.18138632938905805,
+ "spearman_target": 0.1445124059663969,
+ "auroc_edited": 0.5656610440472112,
+ "spearman_level": 0.14833967220636446,
+ "spearman_lpips": 0.1445124059663969,
+ "spearman_lpips_edited": 0.13096567789507346,
+ "vae_control": {
+  "n_real": 759,
+  "n_vae": 759,
+  "auroc_real_vs_vae": 0.5363308284772454,
+  "mean_level_score_real": 0.10213057973695652,
+  "mean_level_score_vae": 0.10761971073320159
+ }
+}

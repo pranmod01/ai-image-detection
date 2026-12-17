@@ -64,7 +64,8 @@ def heldout(held: pd.DataFrame, test: pd.DataFrame | None, kind: str) -> dict:
     res["vae_control"] = vae_control(held_eval, kind)   # SDXL's autoencoder
     if "in_distribution" in res:
         res["gap"] = {k: res["in_distribution"][k] - res["heldout"][k]
-                      for k in ("acc", "balanced_acc", "auroc_edited", "spearman_level")
+                      for k in ("acc", "balanced_acc", "auroc_edited", "spearman_level",
+                                "balanced_acc3", "auroc_ai_vs_not")
                       if isinstance(res["heldout"].get(k), float)
                       and isinstance(res["in_distribution"].get(k), float)}
     return res
@@ -101,7 +102,7 @@ def matched_pairs(df: pd.DataFrame, kind: str, splits=("test",)) -> tuple[dict, 
             s["mean_pred_pil"] = float(p["pred_pil"].mean())
             s["mean_pred_ai"] = float(p["pred_ai"].mean())
         if "lpips_pil" in p.columns:
-            # the visible change should be comparable; report it to check
+            # the visible change should be comparable
             s["mean_lpips_pil"] = float(p["lpips_pil"].mean())
             s["mean_lpips_ai"] = float(p["lpips_ai"].mean())
         return s

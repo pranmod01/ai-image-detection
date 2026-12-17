@@ -1,4 +1,4 @@
-"""Self-test for src/eval: no GPU, no images, no trained model.
+"""Self-test for src/eval.
 
 Builds fake run folders from the committed metadata CSVs, with prediction files
 in exactly the format train.py / predict.py write, for detectors whose answers
@@ -108,6 +108,9 @@ def main():
     check(p["acc"] == 1 and p["balanced_acc"] == 1, "perfect: accuracy and balanced accuracy 1")
     check(p["auroc_edited"] == 1, "perfect: real-vs-edited AUROC 1")
     check(p["spearman_level"] > 0.99, "perfect: Spearman with level ~1")
+    check(p["acc3"] == 1 and p["balanced_acc3"] == 1 and p["frac_ai_missed"] == 0,
+          "perfect: 3-way accuracy 1, no AI image missed")
+    check(p["auroc_ai_vs_not"] == 1, "perfect: AI-vs-not AUROC 1")
     check(p["vae_flagged_edited_vae"] == 1 and p["vae_flagged_edited_real"] == 0,
           "perfect: VAE control flagged, real not")
     h = s.loc[("perfect_ordinal", "heldout_sdxl")]
@@ -120,14 +123,18 @@ def main():
     r = s.loc[("random_ordinal", "test")]
     check(abs(r["auroc_edited"] - 0.5) < 0.05, f"random: AUROC ~0.5 ({r['auroc_edited']:.3f})")
     check(abs(r["balanced_acc"] - 0.2) < 0.05, f"random: balanced accuracy ~0.2 ({r['balanced_acc']:.3f})")
+    check(abs(r["auroc_ai_vs_not"] - 0.5) < 0.05, f"random: AI-vs-not AUROC ~0.5 ({r['auroc_ai_vs_not']:.3f})")
     g = s.loc[("noisy_regression", "test")]
     check(g["spearman_target"] > 0.8 and g["mae"] < 0.03, "regression: tracks LPIPS")
     check(pd.isna(g.get("acc")), "regression: no class accuracy")
     b = s.loc[("baseline_score", "test")]
     check(b["auroc_edited"] > 0.9 and pd.isna(b.get("acc")), "baseline: binary/ranking metrics only")
+    check(b["auroc_ai_vs_not"] > 0.9 and pd.isna(b.get("acc3")), "baseline: AI-vs-not AUROC, no 3-way accuracy")
     res = json.load(open(root / "perfect_ordinal/eval/test.json"))
     check(np.trace(np.array(res["confusion"])) == res["n"], "perfect: diagonal confusion matrix")
+    check(np.trace(np.array(res["confusion3"])) == res["n"], "perfect: diagonal 3-way confusion matrix")
     check((root / "perfect_ordinal/eval/confusion_test.png").exists(), "confusion plot written")
+    check((root / "perfect_ordinal/eval/confusion3_test.png").exists(), "3-way confusion plot written")
     print("\nAll eval checks passed." + (f" Output in {root}" if args.keep else ""))
 
 

@@ -18,9 +18,13 @@ Every prediction file is first given three columns (`add_scores`):
 
 Metrics by kind of run:
   ordinal     class metrics (accuracy, balanced accuracy, MAE in levels,
-              off-by-one accuracy, confusion matrix) + binary + ranking
-  regression  regression metrics vs. `target` (LPIPS) + binary + ranking
-  score       binary + ranking only (a baseline has no 5-level output)
+              off-by-one accuracy, confusion matrix) + 3-way + binary + ranking
+  regression  regression metrics vs. `target` (LPIPS) + AI-vs-not AUROC + binary + ranking
+  score       AI-vs-not AUROC + binary + ranking (a baseline has no 5-level output)
+
+3-way groups: no edit (real), edit without AI (classical), and AI
+(vae_only, light_ai, heavy_ai). VAE-only counts as AI: the image went through
+the diffusion model's autoencoder even though nothing was asked to change.
 """
 
 from __future__ import annotations
@@ -33,6 +37,11 @@ from sklearn.metrics import balanced_accuracy_score, confusion_matrix, roc_auc_s
 from src.data.contract import CLASS_TO_IDX, CLASSES
 
 KINDS = ("ordinal", "regression", "score")
+
+GROUPS = ["no_edit", "edit_no_ai", "ai"]
+CLASS_TO_GROUP = {"real": 0, "classical": 1, "vae_only": 2, "light_ai": 2, "heavy_ai": 2}
+# Group of each 5-level index, for predicted levels
+LEVEL_TO_GROUP = [CLASS_TO_GROUP[c] for c in CLASSES]
 
 
 def out_columns(df: pd.DataFrame) -> list[str]:
@@ -115,7 +124,7 @@ def ordinal_metrics(df: pd.DataFrame) -> dict:
 
 
 def binary_metrics(df: pd.DataFrame, kind: str) -> dict:
-    """Real vs. edited (any non-real class). AUROC needs both kinds of image."""
+    """Real vs. edited (any non-real class)."""
     edited = (df["true_level"] > 0).to_numpy()
     out = {"auroc_edited": _auc(edited, df["edit_score"])}
     if kind == "ordinal":
@@ -123,6 +132,24 @@ def binary_metrics(df: pd.DataFrame, kind: str) -> dict:
         out["binary_acc"] = float((flagged == edited).mean())
         out["binary_balanced_acc"] = (float(balanced_accuracy_score(edited, flagged))
                                       if edited.any() and not edited.all() else None)
+    return out
+
+
+def group_metrics(df: pd.DataFrame, kind: str) -> dict:
+    """No edit / edit without AI / AI. Every kind gets the AI-vs-not AUROC on
+    level_score; ordinal runs also get 3-way accuracy and confusion matrix."""
+    true_g = df["class"].map(CLASS_TO_GROUP).to_numpy()
+    out = {"auroc_ai_vs_not": _auc(true_g == 2, df["level_score"])}
+    if kind == "ordinal":
+        pred_g = np.asarray(LEVEL_TO_GROUP)[df["pred"].to_numpy().astype(int)]
+        present = [g for g in range(len(GROUPS)) if (true_g == g).any()]
+        out["acc3"] = float((pred_g == true_g).mean())
+        # mean per-group recall over the groups present (held-out has no classical)
+        out["balanced_acc3"] = float(np.mean([(pred_g[true_g == g] == g).mean() for g in present]))
+        out["confusion3"] = confusion_matrix(true_g, pred_g, labels=list(range(len(GROUPS)))).tolist()
+        if (true_g == 2).any():
+            # AI images predicted as no edit or as a non-AI edit
+            out["frac_ai_missed"] = float((pred_g[true_g == 2] < 2).mean())
     return out
 
 
@@ -158,6 +185,7 @@ def per_group(df: pd.DataFrame, kind: str, by=("class", "edit_type", "editor")) 
     if kind == "ordinal":
         out["acc"] = g.apply(lambda d: (d["pred"] == d["true_level"]).mean(), include_groups=False)
         out["flagged_edited"] = g.apply(lambda d: (d["pred"] >= 1).mean(), include_groups=False)
+        out["flagged_ai"] = g.apply(lambda d: (d["pred"] >= 2).mean(), include_groups=False)
         out["mean_pred_level"] = g["pred"].mean()
     if "lpips" in df.columns:
         out["mean_lpips"] = g["lpips"].mean()
@@ -174,6 +202,7 @@ def evaluate_predictions(df: pd.DataFrame, kind: str) -> dict:
         res.update(ordinal_metrics(df))
     if kind == "regression":
         res.update(regression_metrics(df))
+    res.update(group_metrics(df, kind))
     res.update(binary_metrics(df, kind))
     res.update(ranking_metrics(df))
     return res

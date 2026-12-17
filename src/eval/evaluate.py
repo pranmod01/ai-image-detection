@@ -1,6 +1,6 @@
 """Shared evaluation: scores every prediction file of every run the
-same way and collects one comparison table. Needs no GPU and no images: only
-the run folders written by src/train/train.py and src/train/predict.py.
+same way and collects one comparison table. Needs only the run folders 
+written by src/train/train.py and src/train/predict.py.
 
   python -m src.eval.evaluate --runs results/*
   python -m src.eval.evaluate --runs results/clip_probe_ordinal results/rgb_resnet50_ordinal_all
@@ -16,7 +16,8 @@ What each predictions_<name>.csv in a run folder is used for:
 Writes:
   <run>/eval/<name>.json              all metrics for that file
   <run>/eval/per_group_<name>.csv     per class x edit_type x editor
-  <run>/eval/confusion_<name>.png     ordinal runs
+  <run>/eval/confusion_<name>.png     ordinal runs, 5 classes
+  <run>/eval/confusion3_<name>.png    ordinal runs, no edit / edit without AI / AI
   <run>/eval/pairs_<name>.csv         matched sets: one row per pair
   <summary> (default results/summary.csv)  one row per (run, prediction file),
                                       the headline numbers, for the report table
@@ -34,14 +35,15 @@ import yaml
 
 from src.data.contract import CLASSES
 from src.eval.analyses import heldout, matched_pairs, vae_control
-from src.eval.metrics import (add_lpips, add_scores, evaluate_predictions, infer_kind,
-                              per_group)
+from src.eval.metrics import (GROUPS, add_lpips, add_scores, evaluate_predictions,
+                              infer_kind, per_group)
 
 ROOT = Path(__file__).resolve().parents[2]
 
 # Headline columns of the summary table, in order.
 SUMMARY_KEYS = ["n", "acc", "balanced_acc", "mae_levels", "off_by_one_acc",
                 "binary_acc", "binary_balanced_acc", "auroc_edited",
+                "acc3", "balanced_acc3", "frac_ai_missed", "auroc_ai_vs_not",
                 "spearman_level", "spearman_lpips", "spearman_lpips_edited",
                 "mae", "rmse", "spearman_target"]
 
@@ -89,7 +91,7 @@ def clean(obj):
     return obj
 
 
-def plot_confusion(conf: list[list[int]], title: str, out: Path) -> None:
+def plot_confusion(conf: list[list[int]], labels: list[str], title: str, out: Path) -> None:
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -100,13 +102,13 @@ def plot_confusion(conf: list[list[int]], title: str, out: Path) -> None:
     frac = np.divide(m, rows, out=np.zeros_like(m), where=rows > 0)
     fig, ax = plt.subplots(figsize=(5.2, 4.6))
     ax.imshow(frac, cmap="Blues", vmin=0, vmax=1)
-    for i in range(len(CLASSES)):
-        for j in range(len(CLASSES)):
+    for i in range(len(labels)):
+        for j in range(len(labels)):
             if m[i, j]:
                 ax.text(j, i, f"{frac[i, j]:.2f}\n({int(m[i, j])})", ha="center", va="center",
                         fontsize=7, color="white" if frac[i, j] > 0.6 else "black")
-    ax.set_xticks(range(len(CLASSES)), CLASSES, rotation=30, ha="right")
-    ax.set_yticks(range(len(CLASSES)), CLASSES)
+    ax.set_xticks(range(len(labels)), labels, rotation=30, ha="right")
+    ax.set_yticks(range(len(labels)), labels)
     ax.set_xlabel("predicted")
     ax.set_ylabel("true")
     ax.set_title(title, fontsize=9)
@@ -146,9 +148,13 @@ def evaluate_run(run: Path, lpips_file, matched_splits) -> list[dict]:
 
         if "matched" not in name:
             per_group(df, kind).to_csv(out_dir / f"per_group_{name}.csv", index=False)
-        conf = res.get("confusion") or res.get("heldout", {}).get("confusion")
-        if conf:
-            plot_confusion(conf, f"{run.name} / {name}", out_dir / f"confusion_{name}.png")
+        main = res.get("heldout", res)
+        if main.get("confusion"):
+            plot_confusion(main["confusion"], CLASSES, f"{run.name} / {name}",
+                           out_dir / f"confusion_{name}.png")
+        if main.get("confusion3"):
+            plot_confusion(main["confusion3"], GROUPS, f"{run.name} / {name} (3-way)",
+                           out_dir / f"confusion3_{name}.png")
 
         with open(out_dir / f"{name}.json", "w") as f:
             json.dump(clean({"run": run.name, "model": model, "kind": kind, **res}), f, indent=1)
@@ -189,7 +195,8 @@ def main():
     out.parent.mkdir(parents=True, exist_ok=True)
     summary.to_csv(out, index=False)
 
-    show = [c for c in ["run", "set", "acc", "balanced_acc", "mae_levels", "auroc_edited",
+    show = [c for c in ["run", "set", "acc", "balanced_acc", "acc3", "auroc_edited",
+                        "auroc_ai_vs_not",
                         "spearman_level", "spearman_lpips", "vae_flagged_edited_vae",
                         "gap_balanced_acc", "matched_frac_ai_higher_level"] if c in summary]
     with pd.option_context("display.width", 200, "display.max_columns", 20):

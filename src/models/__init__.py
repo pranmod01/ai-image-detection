@@ -3,10 +3,11 @@ script can build it by name, e.g. `build_model("rgb_resnet50", num_outputs=5)`.
 Every detector takes [0, 1] RGB tensors (B x 3 x H x W) and does its own
 input normalization.
 
-  rgb_resnet50   Person A
-  dct_resnet50   Person B (full-image DCT)
-  blockdct_resnet50, highpass_resnet50   Person B
-  clip_probe     Person C
+  rgb_resnet50        RGB input
+  dct_resnet50        full-image DCT input
+  blockdct_resnet50   block-DCT input
+  highpass_resnet50   high-pass filtered input
+  clip_probe          frozen CLIP encoder + linear head
 """
 
 MODELS = {}

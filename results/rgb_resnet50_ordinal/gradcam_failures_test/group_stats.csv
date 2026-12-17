@@ -1,0 +1,20 @@
+group,n,score,concentration,concentration_inner,top_left_ratio,top_right_ratio,mask_ratio
+ai_as_edit_no_ai / heavy_ai / img2img,10,1.024,0.508,0.454,0.463,1.313,
+ai_as_edit_no_ai / heavy_ai / inpaint,14,0.588,0.614,0.56,3.776,2.65,0.812
+ai_as_edit_no_ai / light_ai / brightness,8,1.247,0.485,0.422,1.425,1.617,
+ai_as_edit_no_ai / light_ai / img2img,7,0.902,0.441,0.442,1.51,1.2,
+ai_as_edit_no_ai / light_ai / white_balance,6,1.239,0.52,0.424,2.216,0.49,
+ai_as_edit_no_ai / vae_only / vae,38,1.098,0.534,0.459,3.303,1.685,
+ai_as_no_edit / heavy_ai / img2img,13,-0.542,0.646,0.555,3.447,0.955,
+ai_as_no_edit / heavy_ai / inpaint,10,-0.187,0.597,0.554,0.967,0.541,0.887
+ai_as_no_edit / light_ai / img2img,4,-0.199,0.51,0.429,1.738,0.666,
+ai_as_no_edit / light_ai / white_balance,1,-0.177,0.627,0.527,0.0,0.563,
+ai_as_no_edit / vae_only / vae,19,-0.359,0.575,0.533,1.325,1.905,
+edit_no_ai_as_ai / classical / brightness,10,2.635,0.507,0.421,0.395,2.606,
+edit_no_ai_as_ai / classical / contrast,9,1.596,0.546,0.448,1.503,2.512,
+edit_no_ai_as_ai / classical / crop,12,2.369,0.556,0.449,0.363,2.388,
+edit_no_ai_as_ai / classical / jpeg,8,2.499,0.46,0.43,1.339,0.885,
+edit_no_ai_as_ai / classical / saturation,7,2.503,0.511,0.414,0.534,0.328,
+edit_no_ai_as_ai / classical / sharpen,6,4.964,0.376,0.323,1.254,2.107,
+edit_no_ai_as_ai / classical / white_balance,14,2.484,0.517,0.47,1.018,2.216,
+no_edit_as_ai / real / none,40,1.825,0.532,0.466,0.615,0.978,

@@ -40,6 +40,19 @@ edited), pass --mask-col <name> to also get mask_ratio: the share of map weight
 inside the edited region, divided by the region's share of the image. 1 = no
 more attention than chance, > 1 = the model looks at the edit.
 
+Failure cases: scripts/show_examples.py writes cases.csv (every image of a run's
+prediction file, labeled by case, e.g. ai_as_no_edit = an AI edit the model
+called unedited). --cases <cases.csv> runs Grad-CAM on those images instead of a
+sample by class, grouped by case; --case picks which cases. Pass the metadata of
+the same set (e.g. metadata_heldout_sdxl.csv for --set heldout_sdxl), and --split
+all for sets that are not split by train/val/test.
+
+  python scripts/gradcam.py --run results/rgb_resnet50_ordinal \
+      --metadata data/processed/metadata_real.csv data/processed/metadata_classical.csv \
+      data/processed/metadata_diffusion.csv --name failures_test --mask-from-bbox --hide-border \
+      --cases results/rgb_resnet50_ordinal/examples/test/cases.csv \
+      --case ai_as_no_edit ai_as_edit_no_ai no_edit_as_ai edit_no_ai_as_ai
+
 Rectangular inpainting masks can instead be rebuilt from `mask_bbox` in each
 row's params JSON (fractions of the image) with --mask-from-bbox; rows without
 it (every non-inpainting edit) get no mask_ratio. --bbox-order says how the four
@@ -221,7 +234,7 @@ def main():
     ap.add_argument("--run", required=True)
     ap.add_argument("--metadata", nargs="+", required=True)
     ap.add_argument("--name", required=True, help="output folder: gradcam_<name>")
-    ap.add_argument("--split", default="test")
+    ap.add_argument("--split", default="test", help="split to use, or 'all'")
     ap.add_argument("--group-by", nargs="+", default=["class", "edit_type"])
     ap.add_argument("--per-group", type=int, default=40, help="images sampled per group")
     ap.add_argument("--examples", type=int, default=4, help="example overlays per group")
@@ -239,6 +252,8 @@ def main():
     ap.add_argument("--flip", action="store_true",
                     help="mirror images left-right first (checks whether a hotspot "
                          "follows the image content or stays at a fixed position)")
+    ap.add_argument("--cases", help="cases.csv from scripts/show_examples.py: run on these images")
+    ap.add_argument("--case", nargs="+", help="with --cases: only these cases (default: all)")
     ap.add_argument("--batch-size", type=int, default=16)
     ap.add_argument("--seed", type=int, default=0)
     args = ap.parse_args()
@@ -252,12 +267,26 @@ def main():
         raise ValueError("--target level only applies to ordinal runs")
 
     df = load_metadata([ROOT / p for p in args.metadata])
-    df = df[df["split"] == args.split]
+    if args.split != "all":
+        df = df[df["split"] == args.split]
+    group_by = args.group_by
+    if args.cases:
+        cases = pd.read_csv(ROOT / args.cases if not Path(args.cases).is_absolute() else args.cases)
+        if args.case:
+            missing = set(args.case) - set(cases["case"])
+            if missing:
+                raise ValueError(f"no such case(s) in {args.cases}: {sorted(missing)}")
+            cases = cases[cases["case"].isin(args.case)]
+        df = df.merge(cases[["image_id", "case"]].drop_duplicates("image_id"), on="image_id")
+        if df.empty:
+            raise ValueError("none of the case images are in the given metadata/split; "
+                             "pass the metadata of the same set (and --split all if needed)")
+        group_by = ["case"] + [c for c in args.group_by if c != "case"]
     # Random N per group: shuffle once (seeded), then take the first N of each group
     sample = (df.sample(frac=1, random_state=args.seed)
-                .groupby(args.group_by, dropna=False).head(args.per_group)
-                .sort_values(args.group_by).reset_index(drop=True))
-    sample["group"] = sample[args.group_by].astype(str).agg(" / ".join, axis=1)
+                .groupby(group_by, dropna=False).head(args.per_group)
+                .sort_values(group_by).reset_index(drop=True))
+    sample["group"] = sample[group_by].astype(str).agg(" / ".join, axis=1)
     print(f"Grad-CAM ({args.target}) on {len(sample)} images in "
           f"{sample['group'].nunique()} groups, {device}")
 

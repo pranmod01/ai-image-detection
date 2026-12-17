@@ -1,0 +1,596 @@
+image_id,edit_type,recipe,lpips,clip_orig,clip_edit,clip_added,path
+in_val_00069__classical,brightness,brightness x1.23,0.0761,0.0018,0.7567,0.7549,processed/classical/in_val_00069__classical.jpg
+in_val_04403__classical,brightness,brightness x1.27 + contrast x0.72,0.1093,0.1234,0.7838,0.6604,processed/classical/in_val_04403__classical.jpg
+in_val_03704__classical,contrast,contrast x1.32 + saturation x0.81,0.0256,0.0001,0.6083,0.6082,processed/classical/in_val_03704__classical.jpg
+in_val_00950__classical,contrast,brightness x0.76 + contrast x1.20,0.0316,0.0396,0.6228,0.5833,processed/classical/in_val_00950__classical.jpg
+in_val_04980__classical,contrast,contrast x1.31 + jpeg q60,0.0247,0.1297,0.7057,0.576,processed/classical/in_val_04980__classical.jpg
+in_val_02247__classical,crop,crop 85% + contrast x1.36,0.05,0.0027,0.5132,0.5105,processed/classical/in_val_02247__classical.jpg
+in_val_01037__classical,brightness,brightness x1.21,0.1498,0.0001,0.503,0.5028,processed/classical/in_val_01037__classical.jpg
+in_val_02964__classical,white_balance,contrast x1.19 + cooler 13%,0.0271,0.052,0.5487,0.4967,processed/classical/in_val_02964__classical.jpg
+in_val_01202__classical,brightness,brightness x1.27 + saturation x1.34 + jpeg q52,0.1807,0.0,0.4939,0.4939,processed/classical/in_val_01202__classical.jpg
+in_val_01777__classical,brightness,brightness x1.20,0.1493,0.0005,0.4747,0.4742,processed/classical/in_val_01777__classical.jpg
+in_val_03452__classical,contrast,contrast x1.29 + jpeg q42,0.041,0.2562,0.6924,0.4362,processed/classical/in_val_03452__classical.jpg
+in_val_00089__classical,brightness,brightness x1.20 + jpeg q65,0.0662,0.1518,0.5707,0.4188,processed/classical/in_val_00089__classical.jpg
+in_val_01877__classical,contrast,contrast x1.26 + saturation x1.25,0.0343,0.0126,0.4293,0.4167,processed/classical/in_val_01877__classical.jpg
+in_val_03743__classical,crop,crop 90% + brightness x1.28,0.1026,0.0006,0.4089,0.4083,processed/classical/in_val_03743__classical.jpg
+in_val_02289__classical,brightness,brightness x1.18 + jpeg q47,0.0489,0.0122,0.4192,0.407,processed/classical/in_val_02289__classical.jpg
+in_val_04899__classical,jpeg,brightness x1.17 + jpeg q65,0.0913,0.0015,0.4075,0.406,processed/classical/in_val_04899__classical.jpg
+in_val_04353__classical,saturation,contrast x1.38 + saturation x0.78 + jpeg q57,0.0245,0.4225,0.8174,0.395,processed/classical/in_val_04353__classical.jpg
+in_val_03615__classical,brightness,brightness x1.21 + contrast x1.40 + sharpen 131%,0.2502,0.1173,0.5116,0.3943,processed/classical/in_val_03615__classical.jpg
+in_val_02742__classical,saturation,crop 93% + brightness x1.27 + saturation x0.75,0.0641,0.054,0.4414,0.3874,processed/classical/in_val_02742__classical.jpg
+in_val_00624__classical,jpeg,contrast x1.37 + jpeg q57,0.0866,0.0009,0.3867,0.3858,processed/classical/in_val_00624__classical.jpg
+in_val_02806__classical,saturation,brightness x1.25 + saturation x1.20,0.0249,0.1812,0.5652,0.384,processed/classical/in_val_02806__classical.jpg
+in_val_00877__classical,saturation,contrast x1.39 + saturation x1.25 + jpeg q47,0.0519,0.0232,0.4036,0.3804,processed/classical/in_val_00877__classical.jpg
+in_val_01064__classical,contrast,contrast x1.27 + saturation x0.82,0.0424,0.2132,0.5925,0.3793,processed/classical/in_val_01064__classical.jpg
+in_val_00464__classical,jpeg,brightness x1.14 + jpeg q49,0.0863,0.0161,0.3931,0.377,processed/classical/in_val_00464__classical.jpg
+in_val_04952__classical,brightness,brightness x1.21 + warmer 15%,0.1518,0.0001,0.3771,0.377,processed/classical/in_val_04952__classical.jpg
+in_val_04880__classical,crop,crop 88% + brightness x1.29,0.0616,0.117,0.4914,0.3744,processed/classical/in_val_04880__classical.jpg
+in_val_02835__classical,contrast,crop 88% + contrast x1.40 + warmer 14%,0.0865,0.0052,0.3755,0.3702,processed/classical/in_val_02835__classical.jpg
+in_val_02192__classical,contrast,contrast x1.30,0.0362,0.0218,0.378,0.3562,processed/classical/in_val_02192__classical.jpg
+in_val_03247__classical,sharpen,crop 90% + brightness x1.28 + sharpen 109%,0.0794,0.0005,0.348,0.3475,processed/classical/in_val_03247__classical.jpg
+in_val_04593__classical,brightness,brightness x1.18,0.021,0.4154,0.7613,0.3459,processed/classical/in_val_04593__classical.jpg
+in_val_00340__classical,crop,crop 90% + brightness x1.17 + saturation x1.29,0.0747,0.0031,0.347,0.3439,processed/classical/in_val_00340__classical.jpg
+in_val_03720__classical,brightness,brightness x1.18 + warmer 8%,0.0788,0.0061,0.3488,0.3426,processed/classical/in_val_03720__classical.jpg
+in_val_01516__classical,white_balance,brightness x1.24 + warmer 14%,0.0676,0.0183,0.3569,0.3386,processed/classical/in_val_01516__classical.jpg
+in_val_01379__classical,brightness,brightness x1.21,0.0684,0.0134,0.3431,0.3298,processed/classical/in_val_01379__classical.jpg
+in_val_04387__classical,saturation,contrast x1.40 + saturation x1.25,0.1253,0.1205,0.4497,0.3292,processed/classical/in_val_04387__classical.jpg
+in_val_03726__classical,brightness,brightness x1.25,0.0986,0.0089,0.3348,0.3259,processed/classical/in_val_03726__classical.jpg
+in_val_00793__classical,contrast,crop 95% + contrast x1.18 + saturation x0.76,0.0169,0.069,0.3926,0.3237,processed/classical/in_val_00793__classical.jpg
+in_val_00808__classical,brightness,brightness x1.22 + jpeg q47,0.0752,0.0747,0.3974,0.3226,processed/classical/in_val_00808__classical.jpg
+in_val_03650__classical,brightness,crop 91% + brightness x1.22 + contrast x1.38,0.0933,0.0,0.3226,0.3226,processed/classical/in_val_03650__classical.jpg
+in_val_02529__classical,sharpen,crop 93% + brightness x1.25 + sharpen 135%,0.0907,0.0003,0.3224,0.3221,processed/classical/in_val_02529__classical.jpg
+in_val_00737__classical,brightness,crop 89% + brightness x0.79 + contrast x1.22,0.027,0.1119,0.4329,0.321,processed/classical/in_val_00737__classical.jpg
+in_val_02671__classical,brightness,brightness x1.28 + saturation x1.38,0.0604,0.0,0.3191,0.3191,processed/classical/in_val_02671__classical.jpg
+in_val_01725__classical,contrast,contrast x1.28,0.0294,0.0576,0.3732,0.3156,processed/classical/in_val_01725__classical.jpg
+in_val_02030__classical,contrast,crop 87% + brightness x1.27 + contrast x1.36,0.0488,0.0259,0.335,0.3091,processed/classical/in_val_02030__classical.jpg
+in_val_03567__classical,crop,crop 92% + contrast x1.25 + jpeg q59,0.0329,0.0054,0.3132,0.3078,processed/classical/in_val_03567__classical.jpg
+in_val_04832__classical,white_balance,contrast x1.27 + warmer 13%,0.0932,0.0047,0.3034,0.2987,processed/classical/in_val_04832__classical.jpg
+in_val_02981__classical,brightness,brightness x1.22,0.0552,0.0019,0.3,0.2981,processed/classical/in_val_02981__classical.jpg
+in_val_03163__classical,brightness,brightness x1.29 + saturation x0.74,0.0936,0.1063,0.4018,0.2955,processed/classical/in_val_03163__classical.jpg
+in_val_02733__classical,brightness,brightness x1.26 + jpeg q51,0.0505,0.0028,0.2977,0.295,processed/classical/in_val_02733__classical.jpg
+in_val_03192__classical,contrast,brightness x0.80 + contrast x1.35,0.0163,0.0276,0.3213,0.2937,processed/classical/in_val_03192__classical.jpg
+in_val_02741__classical,brightness,brightness x1.18 + contrast x1.36 + saturation x0.77,0.142,0.0022,0.2938,0.2917,processed/classical/in_val_02741__classical.jpg
+in_val_01720__classical,jpeg,contrast x1.37 + jpeg q59,0.0651,0.0765,0.3673,0.2908,processed/classical/in_val_01720__classical.jpg
+in_val_03521__classical,contrast,contrast x1.39,0.0669,0.0351,0.3233,0.2882,processed/classical/in_val_03521__classical.jpg
+in_val_01133__classical,contrast,contrast x1.34 + saturation x1.17 + jpeg q51,0.0464,0.0023,0.2894,0.2871,processed/classical/in_val_01133__classical.jpg
+in_val_04284__classical,sharpen,crop 93% + contrast x1.36 + sharpen 148%,0.067,0.1475,0.4294,0.2819,processed/classical/in_val_04284__classical.jpg
+in_val_03234__classical,brightness,brightness x1.29 + saturation x0.80,0.0919,0.1005,0.3823,0.2819,processed/classical/in_val_03234__classical.jpg
+in_val_03582__classical,contrast,contrast x1.31 + sharpen 90% + jpeg q41,0.0485,0.1887,0.4705,0.2818,processed/classical/in_val_03582__classical.jpg
+in_val_04213__classical,crop,crop 89% + brightness x1.14 + saturation x1.29,0.0338,0.0611,0.3381,0.277,processed/classical/in_val_04213__classical.jpg
+in_val_04425__classical,jpeg,brightness x1.14 + jpeg q40,0.0344,0.0002,0.2715,0.2713,processed/classical/in_val_04425__classical.jpg
+in_val_03870__classical,contrast,contrast x1.28,0.0491,0.0019,0.2677,0.2657,processed/classical/in_val_03870__classical.jpg
+in_val_01020__classical,saturation,brightness x1.22 + saturation x1.32 + sharpen 53%,0.0542,0.0024,0.2679,0.2654,processed/classical/in_val_01020__classical.jpg
+in_val_00113__classical,contrast,contrast x1.31 + jpeg q52,0.0266,0.0918,0.3535,0.2617,processed/classical/in_val_00113__classical.jpg
+in_val_00034__classical,brightness,brightness x0.76 + contrast x1.20,0.0198,0.0,0.2607,0.2607,processed/classical/in_val_00034__classical.jpg
+in_val_00920__classical,saturation,contrast x1.38 + saturation x1.23,0.0509,0.0238,0.2832,0.2594,processed/classical/in_val_00920__classical.jpg
+in_val_04615__classical,sharpen,contrast x1.30 + sharpen 139%,0.0769,0.2671,0.5258,0.2587,processed/classical/in_val_04615__classical.jpg
+in_val_01605__classical,brightness,brightness x1.28 + saturation x0.77,0.0372,0.0,0.2581,0.2581,processed/classical/in_val_01605__classical.jpg
+in_val_02262__classical,contrast,contrast x1.29 + saturation x0.79,0.0268,0.029,0.2867,0.2578,processed/classical/in_val_02262__classical.jpg
+in_val_03910__classical,contrast,contrast x1.38,0.0302,0.048,0.3045,0.2564,processed/classical/in_val_03910__classical.jpg
+in_val_03640__classical,white_balance,contrast x1.37 + cooler 12%,0.055,0.1041,0.3602,0.2561,processed/classical/in_val_03640__classical.jpg
+in_val_03690__classical,brightness,brightness x1.28 + sharpen 130%,0.1229,0.0029,0.2581,0.2551,processed/classical/in_val_03690__classical.jpg
+in_val_02828__classical,brightness,brightness x1.28 + saturation x0.83,0.0311,0.0016,0.2559,0.2543,processed/classical/in_val_02828__classical.jpg
+in_val_01267__classical,crop,crop 90% + brightness x1.30 + saturation x1.28,0.0669,0.0001,0.2525,0.2524,processed/classical/in_val_01267__classical.jpg
+in_val_03593__classical,white_balance,contrast x1.35 + warmer 14%,0.1198,0.0945,0.3449,0.2504,processed/classical/in_val_03593__classical.jpg
+in_val_02472__classical,contrast,contrast x1.39,0.0404,0.0014,0.2513,0.2499,processed/classical/in_val_02472__classical.jpg
+in_val_04163__classical,brightness,brightness x1.14,0.0582,0.015,0.2642,0.2492,processed/classical/in_val_04163__classical.jpg
+in_val_02211__classical,contrast,contrast x1.39 + sharpen 144%,0.1166,0.0708,0.3168,0.246,processed/classical/in_val_02211__classical.jpg
+in_val_04071__classical,brightness,brightness x1.13 + contrast x1.26 + jpeg q61,0.1061,0.0031,0.2482,0.2451,processed/classical/in_val_04071__classical.jpg
+in_val_03216__classical,brightness,brightness x1.19 + contrast x1.27,0.0554,0.0032,0.2478,0.2445,processed/classical/in_val_03216__classical.jpg
+in_val_02065__classical,contrast,contrast x1.39,0.0351,0.0261,0.2703,0.2442,processed/classical/in_val_02065__classical.jpg
+in_val_01394__classical,crop,crop 86% + contrast x1.34,0.108,0.0044,0.2476,0.2432,processed/classical/in_val_01394__classical.jpg
+in_val_01145__classical,white_balance,contrast x1.39 + warmer 11%,0.0571,0.0422,0.2837,0.2414,processed/classical/in_val_01145__classical.jpg
+in_val_01631__classical,sharpen,contrast x1.28 + sharpen 65%,0.0406,0.0499,0.2877,0.2378,processed/classical/in_val_01631__classical.jpg
+in_val_04143__classical,contrast,contrast x1.36,0.0651,0.272,0.5088,0.2368,processed/classical/in_val_04143__classical.jpg
+in_val_02800__classical,brightness,brightness x1.22,0.0544,0.003,0.2393,0.2363,processed/classical/in_val_02800__classical.jpg
+in_val_02831__classical,contrast,contrast x1.39 + jpeg q60,0.0645,0.0023,0.2381,0.2358,processed/classical/in_val_02831__classical.jpg
+in_val_03210__classical,brightness,brightness x1.25 + contrast x1.35,0.1282,0.0346,0.2678,0.2332,processed/classical/in_val_03210__classical.jpg
+in_val_02274__classical,brightness,brightness x1.28,0.0528,0.0011,0.2294,0.2284,processed/classical/in_val_02274__classical.jpg
+in_val_00518__classical,brightness,brightness x1.21,0.033,0.0,0.2275,0.2275,processed/classical/in_val_00518__classical.jpg
+in_val_02414__classical,saturation,brightness x1.23 + contrast x1.33 + saturation x0.70,0.0832,0.0542,0.2792,0.225,processed/classical/in_val_02414__classical.jpg
+in_val_04816__classical,contrast,contrast x1.34,0.0698,0.1983,0.4224,0.2241,processed/classical/in_val_04816__classical.jpg
+in_val_03253__classical,jpeg,contrast x1.40 + sharpen 143% + jpeg q56,0.0908,0.0128,0.2361,0.2233,processed/classical/in_val_03253__classical.jpg
+in_val_03292__classical,contrast,contrast x1.34,0.0491,0.0442,0.2673,0.2231,processed/classical/in_val_03292__classical.jpg
+in_val_04321__classical,contrast,crop 86% + contrast x1.34 + sharpen 131%,0.0952,0.2603,0.4829,0.2227,processed/classical/in_val_04321__classical.jpg
+in_val_03858__classical,crop,crop 92% + brightness x1.23 + contrast x1.35,0.0781,0.0691,0.2911,0.222,processed/classical/in_val_03858__classical.jpg
+in_val_04742__classical,sharpen,contrast x1.39 + sharpen 76%,0.0439,0.0618,0.2835,0.2217,processed/classical/in_val_04742__classical.jpg
+in_val_01755__classical,saturation,contrast x1.24 + warmer 14% + saturation x0.68,0.0903,0.0615,0.2831,0.2217,processed/classical/in_val_01755__classical.jpg
+in_val_02516__classical,contrast,contrast x1.38 + sharpen 91% + jpeg q58,0.1071,0.0134,0.2339,0.2205,processed/classical/in_val_02516__classical.jpg
+in_val_04205__classical,contrast,crop 93% + contrast x1.26,0.0591,0.1491,0.3694,0.2202,processed/classical/in_val_04205__classical.jpg
+in_val_04380__classical,contrast,contrast x1.27 + sharpen 97%,0.0771,0.0152,0.2344,0.2192,processed/classical/in_val_04380__classical.jpg
+in_val_01776__classical,contrast,contrast x1.30,0.0294,0.0056,0.2248,0.2192,processed/classical/in_val_01776__classical.jpg
+in_val_04856__classical,brightness,brightness x1.16 + sharpen 130%,0.0802,0.1362,0.3553,0.2191,processed/classical/in_val_04856__classical.jpg
+in_val_03860__classical,contrast,crop 91% + contrast x1.37,0.0574,0.007,0.224,0.2171,processed/classical/in_val_03860__classical.jpg
+in_val_00087__classical,saturation,brightness x1.14 + contrast x1.16 + saturation x1.29,0.0388,0.1567,0.3719,0.2152,processed/classical/in_val_00087__classical.jpg
+in_val_04591__classical,sharpen,brightness x1.22 + cooler 6% + sharpen 113%,0.119,0.0003,0.2153,0.215,processed/classical/in_val_04591__classical.jpg
+in_val_00966__classical,contrast,contrast x1.37 + cooler 8% + saturation x0.73,0.0584,0.0088,0.2231,0.2144,processed/classical/in_val_00966__classical.jpg
+in_val_01764__classical,jpeg,brightness x1.29 + jpeg q59,0.1059,0.0,0.2129,0.2129,processed/classical/in_val_01764__classical.jpg
+in_val_00629__classical,brightness,brightness x1.20,0.0273,0.1361,0.3488,0.2127,processed/classical/in_val_00629__classical.jpg
+in_val_04569__classical,brightness,brightness x0.78 + contrast x1.25,0.0331,0.0007,0.212,0.2113,processed/classical/in_val_04569__classical.jpg
+in_val_00975__classical,sharpen,contrast x1.33 + sharpen 118%,0.0902,0.3741,0.5836,0.2095,processed/classical/in_val_00975__classical.jpg
+in_val_02215__classical,contrast,contrast x1.22,0.0178,0.6346,0.8439,0.2094,processed/classical/in_val_02215__classical.jpg
+in_val_02922__classical,white_balance,contrast x1.26 + cooler 14% + saturation x0.70,0.0362,0.0198,0.2288,0.209,processed/classical/in_val_02922__classical.jpg
+in_val_01702__classical,white_balance,contrast x1.37 + cooler 14%,0.0822,0.0543,0.2627,0.2083,processed/classical/in_val_01702__classical.jpg
+in_val_01373__classical,contrast,contrast x1.35 + saturation x1.39 + sharpen 150%,0.1401,0.0881,0.2964,0.2083,processed/classical/in_val_01373__classical.jpg
+in_val_04393__classical,contrast,brightness x1.27 + contrast x1.31 + jpeg q58,0.131,0.0026,0.2101,0.2074,processed/classical/in_val_04393__classical.jpg
+in_val_00724__classical,brightness,brightness x1.18,0.0324,0.2089,0.4161,0.2071,processed/classical/in_val_00724__classical.jpg
+in_val_02441__classical,crop,crop 85% + contrast x1.31 + saturation x0.82,0.0232,0.0312,0.2373,0.2061,processed/classical/in_val_02441__classical.jpg
+in_val_04337__classical,jpeg,contrast x1.38 + jpeg q51,0.0402,0.0129,0.2187,0.2057,processed/classical/in_val_04337__classical.jpg
+in_val_01289__classical,jpeg,crop 86% + contrast x1.28 + jpeg q47,0.0376,0.0401,0.2458,0.2057,processed/classical/in_val_01289__classical.jpg
+in_val_04524__classical,jpeg,contrast x1.29 + jpeg q51,0.0541,0.1613,0.3656,0.2043,processed/classical/in_val_04524__classical.jpg
+in_val_00339__classical,contrast,crop 91% + contrast x1.20 + jpeg q46,0.0259,0.2281,0.4322,0.2041,processed/classical/in_val_00339__classical.jpg
+in_val_00109__classical,contrast,crop 87% + contrast x1.22 + jpeg q43,0.0236,0.1965,0.4006,0.2041,processed/classical/in_val_00109__classical.jpg
+in_val_00147__classical,brightness,brightness x1.22 + jpeg q48,0.1307,0.1888,0.3928,0.204,processed/classical/in_val_00147__classical.jpg
+in_val_02014__classical,contrast,crop 94% + contrast x1.25 + sharpen 95%,0.0473,0.1031,0.3068,0.2038,processed/classical/in_val_02014__classical.jpg
+in_val_02001__classical,crop,crop 89% + brightness x1.18 + contrast x1.33,0.0941,0.0715,0.2751,0.2036,processed/classical/in_val_02001__classical.jpg
+in_val_02148__classical,jpeg,crop 90% + contrast x1.23 + jpeg q56,0.0298,0.1533,0.3567,0.2034,processed/classical/in_val_02148__classical.jpg
+in_val_02277__classical,brightness,brightness x1.22 + sharpen 83%,0.0339,0.0732,0.2765,0.2033,processed/classical/in_val_02277__classical.jpg
+in_val_03142__classical,contrast,contrast x1.23 + cooler 8%,0.0316,0.0217,0.2249,0.2032,processed/classical/in_val_03142__classical.jpg
+in_val_00899__classical,saturation,contrast x1.36 + saturation x0.65 + sharpen 124%,0.0825,0.0595,0.262,0.2025,processed/classical/in_val_00899__classical.jpg
+in_val_01724__classical,brightness,brightness x1.27,0.044,0.0,0.2017,0.2017,processed/classical/in_val_01724__classical.jpg
+in_val_01149__classical,crop,crop 85% + brightness x1.18 + sharpen 139%,0.0683,0.0124,0.2128,0.2004,processed/classical/in_val_01149__classical.jpg
+in_val_01153__classical,contrast,contrast x1.35,0.0261,0.028,0.2272,0.1992,processed/classical/in_val_01153__classical.jpg
+in_val_02234__classical,brightness,brightness x1.13,0.0285,0.0086,0.2059,0.1973,processed/classical/in_val_02234__classical.jpg
+in_val_00016__classical,contrast,contrast x1.31,0.0313,0.1466,0.343,0.1964,processed/classical/in_val_00016__classical.jpg
+in_val_02591__classical,contrast,brightness x1.21 + contrast x1.25 + sharpen 134%,0.1345,0.0469,0.2422,0.1953,processed/classical/in_val_02591__classical.jpg
+in_val_00664__classical,brightness,brightness x1.25,0.0946,0.0328,0.2278,0.195,processed/classical/in_val_00664__classical.jpg
+in_val_01603__classical,brightness,brightness x1.27,0.0231,0.2078,0.4023,0.1944,processed/classical/in_val_01603__classical.jpg
+in_val_03480__classical,contrast,contrast x1.36,0.0243,0.2166,0.4108,0.1942,processed/classical/in_val_03480__classical.jpg
+in_val_00419__classical,crop,crop 93% + contrast x1.26,0.0373,0.0596,0.2532,0.1936,processed/classical/in_val_00419__classical.jpg
+in_val_04909__classical,saturation,brightness x1.21 + saturation x0.76,0.0406,0.0011,0.1944,0.1933,processed/classical/in_val_04909__classical.jpg
+in_val_02043__classical,contrast,brightness x1.25 + contrast x1.36 + sharpen 112%,0.1431,0.0071,0.2002,0.1931,processed/classical/in_val_02043__classical.jpg
+in_val_00573__classical,contrast,contrast x1.24 + sharpen 56%,0.0683,0.0026,0.1952,0.1926,processed/classical/in_val_00573__classical.jpg
+in_val_03212__classical,saturation,contrast x1.39 + cooler 14% + saturation x0.76,0.0704,0.1225,0.3129,0.1904,processed/classical/in_val_03212__classical.jpg
+in_val_03362__classical,sharpen,brightness x1.26 + sharpen 91%,0.0816,0.0183,0.2075,0.1893,processed/classical/in_val_03362__classical.jpg
+in_val_03918__classical,brightness,brightness x1.30,0.0682,0.0091,0.1984,0.1892,processed/classical/in_val_03918__classical.jpg
+in_val_02197__classical,sharpen,crop 95% + contrast x1.32 + sharpen 63%,0.04,0.0046,0.1906,0.186,processed/classical/in_val_02197__classical.jpg
+in_val_03972__classical,jpeg,contrast x1.21 + jpeg q62,0.0156,0.0148,0.2006,0.1858,processed/classical/in_val_03972__classical.jpg
+in_val_03072__classical,jpeg,brightness x1.28 + saturation x0.65 + jpeg q45,0.1303,0.107,0.2914,0.1843,processed/classical/in_val_03072__classical.jpg
+in_val_02972__classical,brightness,brightness x1.27,0.0707,0.0437,0.228,0.1843,processed/classical/in_val_02972__classical.jpg
+in_val_02573__classical,contrast,crop 90% + contrast x1.23,0.0487,0.031,0.2113,0.1803,processed/classical/in_val_02573__classical.jpg
+in_val_04972__classical,brightness,brightness x1.16,0.055,0.0509,0.2296,0.1787,processed/classical/in_val_04972__classical.jpg
+in_val_00312__classical,contrast,contrast x1.19 + saturation x0.75,0.0222,0.3776,0.5562,0.1785,processed/classical/in_val_00312__classical.jpg
+in_val_04039__classical,brightness,crop 89% + brightness x1.20 + warmer 6%,0.1185,0.2427,0.4211,0.1784,processed/classical/in_val_04039__classical.jpg
+in_val_02429__classical,jpeg,contrast x1.32 + jpeg q49,0.0427,0.242,0.4201,0.1781,processed/classical/in_val_02429__classical.jpg
+in_val_01970__classical,crop,crop 94% + contrast x1.26,0.0354,0.0272,0.2036,0.1764,processed/classical/in_val_01970__classical.jpg
+in_val_02691__classical,contrast,crop 90% + contrast x1.31 + saturation x0.75,0.028,0.1221,0.2976,0.1755,processed/classical/in_val_02691__classical.jpg
+in_val_00375__classical,saturation,crop 87% + contrast x1.16 + saturation x1.19,0.0188,0.012,0.187,0.1749,processed/classical/in_val_00375__classical.jpg
+in_val_00012__classical,contrast,contrast x1.24,0.026,0.1138,0.2878,0.174,processed/classical/in_val_00012__classical.jpg
+in_val_00673__classical,contrast,contrast x1.29,0.0234,0.3216,0.4947,0.173,processed/classical/in_val_00673__classical.jpg
+in_val_00761__classical,jpeg,brightness x1.26 + jpeg q65,0.053,0.0165,0.1892,0.1727,processed/classical/in_val_00761__classical.jpg
+in_val_01415__classical,brightness,brightness x1.23 + contrast x1.19,0.0658,0.0119,0.1842,0.1723,processed/classical/in_val_01415__classical.jpg
+in_val_04311__classical,jpeg,contrast x1.39 + jpeg q40,0.0458,0.0105,0.1828,0.1723,processed/classical/in_val_04311__classical.jpg
+in_val_03393__classical,contrast,contrast x1.39,0.0594,0.0213,0.1926,0.1713,processed/classical/in_val_03393__classical.jpg
+in_val_02747__classical,contrast,contrast x1.39,0.0366,0.0235,0.1947,0.1712,processed/classical/in_val_02747__classical.jpg
+in_val_02940__classical,contrast,contrast x1.36 + jpeg q58,0.0482,0.109,0.2803,0.1712,processed/classical/in_val_02940__classical.jpg
+in_val_03435__classical,crop,crop 93% + brightness x1.22 + contrast x1.35,0.1531,0.0438,0.2142,0.1704,processed/classical/in_val_03435__classical.jpg
+in_val_03355__classical,contrast,contrast x1.27,0.0258,0.063,0.2314,0.1684,processed/classical/in_val_03355__classical.jpg
+in_val_03419__classical,brightness,brightness x1.19 + contrast x1.19,0.0674,0.0101,0.1783,0.1682,processed/classical/in_val_03419__classical.jpg
+in_val_04388__classical,contrast,contrast x1.32,0.0279,0.0231,0.1907,0.1676,processed/classical/in_val_04388__classical.jpg
+in_val_04715__classical,contrast,contrast x1.31 + jpeg q41,0.0444,0.1039,0.2707,0.1668,processed/classical/in_val_04715__classical.jpg
+in_val_02544__classical,contrast,contrast x1.18,0.0174,0.0299,0.1964,0.1665,processed/classical/in_val_02544__classical.jpg
+in_val_01284__classical,brightness,brightness x1.24 + contrast x1.33,0.0465,0.0416,0.2075,0.1659,processed/classical/in_val_01284__classical.jpg
+in_val_01701__classical,contrast,contrast x1.32,0.0284,0.0254,0.191,0.1656,processed/classical/in_val_01701__classical.jpg
+in_val_01944__classical,brightness,brightness x1.29,0.0604,0.0814,0.2462,0.1649,processed/classical/in_val_01944__classical.jpg
+in_val_04227__classical,brightness,brightness x1.19,0.0157,0.0004,0.1635,0.1631,processed/classical/in_val_04227__classical.jpg
+in_val_03798__classical,jpeg,contrast x1.19 + sharpen 130% + jpeg q44,0.094,0.0084,0.1708,0.1624,processed/classical/in_val_03798__classical.jpg
+in_val_02682__classical,contrast,contrast x1.40,0.0473,0.0157,0.1766,0.1609,processed/classical/in_val_02682__classical.jpg
+in_val_01248__classical,saturation,contrast x1.21 + saturation x0.76,0.0194,0.1848,0.3437,0.1589,processed/classical/in_val_01248__classical.jpg
+in_val_03280__classical,contrast,crop 91% + contrast x1.28 + saturation x0.65,0.0619,0.0569,0.2138,0.1569,processed/classical/in_val_03280__classical.jpg
+in_val_03390__classical,contrast,contrast x1.28,0.0233,0.0005,0.1573,0.1568,processed/classical/in_val_03390__classical.jpg
+in_val_02165__classical,contrast,contrast x1.38,0.0546,0.0077,0.1639,0.1562,processed/classical/in_val_02165__classical.jpg
+in_val_02948__classical,brightness,brightness x1.24,0.0666,0.0216,0.1772,0.1555,processed/classical/in_val_02948__classical.jpg
+in_val_00998__classical,contrast,crop 87% + contrast x1.25,0.056,0.105,0.2603,0.1553,processed/classical/in_val_00998__classical.jpg
+in_val_00344__classical,brightness,brightness x1.22 + contrast x1.16,0.0384,0.0223,0.1772,0.155,processed/classical/in_val_00344__classical.jpg
+in_val_04981__classical,brightness,brightness x1.26,0.0708,0.0498,0.2041,0.1544,processed/classical/in_val_04981__classical.jpg
+in_val_03113__classical,crop,crop 85% + contrast x1.18,0.0216,0.001,0.1541,0.153,processed/classical/in_val_03113__classical.jpg
+in_val_00954__classical,saturation,contrast x1.35 + saturation x0.74,0.0412,0.0063,0.1588,0.1525,processed/classical/in_val_00954__classical.jpg
+in_val_01822__classical,contrast,crop 87% + contrast x1.37,0.0367,0.0004,0.1527,0.1523,processed/classical/in_val_01822__classical.jpg
+in_val_00774__classical,brightness,brightness x1.21 + contrast x1.34,0.0424,0.0075,0.1591,0.1516,processed/classical/in_val_00774__classical.jpg
+in_val_03442__classical,saturation,crop 94% + contrast x1.22 + saturation x1.24,0.0223,0.0126,0.1639,0.1513,processed/classical/in_val_03442__classical.jpg
+in_val_00869__classical,contrast,contrast x1.29 + saturation x0.82,0.021,0.0073,0.1578,0.1505,processed/classical/in_val_00869__classical.jpg
+in_val_00138__classical,crop,crop 87% + contrast x1.31,0.074,0.0419,0.1903,0.1484,processed/classical/in_val_00138__classical.jpg
+in_val_03389__classical,saturation,contrast x1.37 + saturation x0.68,0.0435,0.4048,0.553,0.1483,processed/classical/in_val_03389__classical.jpg
+in_val_02389__classical,contrast,contrast x1.30,0.021,0.2111,0.3588,0.1477,processed/classical/in_val_02389__classical.jpg
+in_val_03338__classical,jpeg,brightness x1.21 + jpeg q44,0.0792,0.0181,0.1658,0.1477,processed/classical/in_val_03338__classical.jpg
+in_val_04519__classical,crop,crop 91% + contrast x1.22 + warmer 9%,0.0387,0.0161,0.1637,0.1476,processed/classical/in_val_04519__classical.jpg
+in_val_00084__classical,brightness,crop 88% + brightness x1.22,0.0238,0.0448,0.1919,0.1471,processed/classical/in_val_00084__classical.jpg
+in_val_03098__classical,crop,crop 93% + brightness x1.22,0.0367,0.2749,0.422,0.1471,processed/classical/in_val_03098__classical.jpg
+in_val_04795__classical,brightness,brightness x1.30 + saturation x1.33 + jpeg q63,0.1025,0.048,0.1947,0.1467,processed/classical/in_val_04795__classical.jpg
+in_val_00694__classical,crop,crop 92% + brightness x1.17 + saturation x1.35,0.0331,0.0683,0.2146,0.1463,processed/classical/in_val_00694__classical.jpg
+in_val_01567__classical,sharpen,contrast x1.22 + sharpen 147%,0.0787,0.0074,0.1534,0.1461,processed/classical/in_val_01567__classical.jpg
+in_val_01429__classical,contrast,contrast x1.20,0.0258,0.0695,0.2151,0.1455,processed/classical/in_val_01429__classical.jpg
+in_val_03154__classical,brightness,brightness x1.23,0.0684,0.0501,0.1952,0.1451,processed/classical/in_val_03154__classical.jpg
+in_val_03038__classical,brightness,brightness x1.17,0.0554,0.1345,0.2794,0.1449,processed/classical/in_val_03038__classical.jpg
+in_val_00800__classical,brightness,brightness x1.23 + sharpen 99%,0.1059,0.0,0.1449,0.1449,processed/classical/in_val_00800__classical.jpg
+in_val_02328__classical,sharpen,contrast x1.39 + sharpen 134% + jpeg q61,0.1091,0.0051,0.1497,0.1446,processed/classical/in_val_02328__classical.jpg
+in_val_01231__classical,crop,crop 90% + brightness x1.15 + contrast x1.39,0.0726,0.0074,0.152,0.1446,processed/classical/in_val_01231__classical.jpg
+in_val_01377__classical,sharpen,brightness x1.19 + sharpen 51%,0.0592,0.0007,0.1451,0.1444,processed/classical/in_val_01377__classical.jpg
+in_val_03638__classical,white_balance,contrast x1.38 + warmer 9% + jpeg q52,0.0507,0.011,0.1548,0.1439,processed/classical/in_val_03638__classical.jpg
+in_val_02952__classical,brightness,brightness x0.76 + contrast x1.35,0.0243,0.0179,0.1617,0.1438,processed/classical/in_val_02952__classical.jpg
+in_val_04703__classical,contrast,contrast x1.21,0.029,0.1254,0.2692,0.1438,processed/classical/in_val_04703__classical.jpg
+in_val_00889__classical,brightness,crop 85% + brightness x1.25,0.0435,0.0,0.1429,0.1429,processed/classical/in_val_00889__classical.jpg
+in_val_01113__classical,saturation,brightness x1.21 + saturation x0.76,0.0509,0.0518,0.1941,0.1423,processed/classical/in_val_01113__classical.jpg
+in_val_02500__classical,brightness,brightness x0.83 + saturation x0.68,0.036,0.1406,0.2827,0.1421,processed/classical/in_val_02500__classical.jpg
+in_val_01662__classical,jpeg,contrast x1.28 + jpeg q56,0.041,0.0585,0.2002,0.1417,processed/classical/in_val_01662__classical.jpg
+in_val_00984__classical,crop,crop 93% + brightness x1.25 + contrast x1.35,0.1194,0.5637,0.705,0.1414,processed/classical/in_val_00984__classical.jpg
+in_val_00938__classical,saturation,contrast x1.33 + saturation x1.21,0.0561,0.0114,0.1523,0.1409,processed/classical/in_val_00938__classical.jpg
+in_val_01759__classical,jpeg,contrast x1.32 + sharpen 70% + jpeg q41,0.0686,0.0182,0.1586,0.1404,processed/classical/in_val_01759__classical.jpg
+in_val_02644__classical,contrast,brightness x1.29 + contrast x1.21 + warmer 9%,0.072,0.0753,0.2157,0.1404,processed/classical/in_val_02644__classical.jpg
+in_val_03677__classical,contrast,contrast x1.16 + saturation x1.15 + jpeg q50,0.023,0.0177,0.1579,0.1403,processed/classical/in_val_03677__classical.jpg
+in_val_04851__classical,contrast,contrast x1.18 + sharpen 150%,0.0487,0.0074,0.1475,0.14,processed/classical/in_val_04851__classical.jpg
+in_val_01356__classical,saturation,contrast x1.38 + saturation x1.20,0.115,0.0,0.14,0.14,processed/classical/in_val_01356__classical.jpg
+in_val_03037__classical,contrast,contrast x1.35 + cooler 11%,0.0528,0.0192,0.1579,0.1388,processed/classical/in_val_03037__classical.jpg
+in_val_00805__classical,white_balance,brightness x1.29 + warmer 9%,0.0381,0.0,0.1388,0.1387,processed/classical/in_val_00805__classical.jpg
+in_val_01218__classical,contrast,contrast x1.34,0.0325,0.0513,0.19,0.1387,processed/classical/in_val_01218__classical.jpg
+in_val_00986__classical,crop,crop 91% + contrast x1.22,0.0289,0.0134,0.1515,0.1382,processed/classical/in_val_00986__classical.jpg
+in_val_01646__classical,contrast,crop 89% + contrast x1.31,0.0307,0.0278,0.166,0.1381,processed/classical/in_val_01646__classical.jpg
+in_val_02038__classical,saturation,contrast x1.22 + saturation x0.71,0.0281,0.004,0.1418,0.1378,processed/classical/in_val_02038__classical.jpg
+in_val_02019__classical,jpeg,brightness x0.78 + contrast x1.17 + jpeg q41,0.0182,0.0842,0.222,0.1378,processed/classical/in_val_02019__classical.jpg
+in_val_02022__classical,jpeg,brightness x1.23 + jpeg q65,0.0451,0.0605,0.1977,0.1372,processed/classical/in_val_02022__classical.jpg
+in_val_00857__classical,brightness,brightness x1.26,0.136,0.2691,0.4062,0.1371,processed/classical/in_val_00857__classical.jpg
+in_val_03518__classical,crop,crop 90% + brightness x1.14 + contrast x1.27,0.0573,0.0223,0.1585,0.1362,processed/classical/in_val_03518__classical.jpg
+in_val_01954__classical,contrast,contrast x1.40 + sharpen 116%,0.0822,0.0,0.136,0.136,processed/classical/in_val_01954__classical.jpg
+in_val_01015__classical,contrast,contrast x1.29 + saturation x1.30 + jpeg q65,0.0358,0.1952,0.3308,0.1357,processed/classical/in_val_01015__classical.jpg
+in_val_03351__classical,contrast,contrast x1.22,0.026,0.018,0.1536,0.1357,processed/classical/in_val_03351__classical.jpg
+in_val_03906__classical,brightness,crop 87% + brightness x1.28,0.0432,0.0108,0.1462,0.1355,processed/classical/in_val_03906__classical.jpg
+in_val_03354__classical,saturation,contrast x1.35 + saturation x1.26,0.0372,0.0215,0.1564,0.1349,processed/classical/in_val_03354__classical.jpg
+in_val_01068__classical,saturation,contrast x1.37 + saturation x1.36,0.0567,0.0017,0.1359,0.1341,processed/classical/in_val_01068__classical.jpg
+in_val_01809__classical,saturation,contrast x1.38 + saturation x0.78,0.0425,0.0337,0.1672,0.1335,processed/classical/in_val_01809__classical.jpg
+in_val_03246__classical,contrast,contrast x1.39,0.0541,0.0556,0.1889,0.1333,processed/classical/in_val_03246__classical.jpg
+in_val_00359__classical,contrast,contrast x1.26,0.0268,0.0043,0.1373,0.1331,processed/classical/in_val_00359__classical.jpg
+in_val_03159__classical,contrast,contrast x1.23 + saturation x0.70 + sharpen 124%,0.1192,0.0247,0.1575,0.1329,processed/classical/in_val_03159__classical.jpg
+in_val_00096__classical,contrast,contrast x1.31 + saturation x0.70 + jpeg q65,0.0228,0.083,0.2157,0.1326,processed/classical/in_val_00096__classical.jpg
+in_val_04794__classical,contrast,contrast x1.22,0.0153,0.2465,0.379,0.1324,processed/classical/in_val_04794__classical.jpg
+in_val_02099__classical,saturation,contrast x1.29 + saturation x1.28,0.0495,0.0131,0.1448,0.1317,processed/classical/in_val_02099__classical.jpg
+in_val_04487__classical,brightness,brightness x1.27,0.0527,0.0001,0.1314,0.1313,processed/classical/in_val_04487__classical.jpg
+in_val_01396__classical,contrast,contrast x1.32 + saturation x0.77,0.0385,0.1166,0.2473,0.1307,processed/classical/in_val_01396__classical.jpg
+in_val_01209__classical,brightness,crop 90% + brightness x1.26 + jpeg q64,0.0435,0.0378,0.168,0.1302,processed/classical/in_val_01209__classical.jpg
+in_val_02817__classical,crop,crop 90% + brightness x1.25 + warmer 10%,0.0338,0.0975,0.2277,0.1302,processed/classical/in_val_02817__classical.jpg
+in_val_02233__classical,crop,crop 88% + brightness x1.21 + sharpen 67%,0.0503,0.1808,0.3104,0.1297,processed/classical/in_val_02233__classical.jpg
+in_val_04252__classical,brightness,brightness x1.27,0.0467,0.0087,0.1384,0.1297,processed/classical/in_val_04252__classical.jpg
+in_val_04556__classical,contrast,crop 95% + contrast x1.35,0.0273,0.0639,0.1927,0.1288,processed/classical/in_val_04556__classical.jpg
+in_val_03767__classical,jpeg,contrast x1.33 + sharpen 62% + jpeg q60,0.058,0.0059,0.1346,0.1287,processed/classical/in_val_03767__classical.jpg
+in_val_01385__classical,sharpen,contrast x1.35 + sharpen 72%,0.1222,0.0201,0.1484,0.1283,processed/classical/in_val_01385__classical.jpg
+in_val_02822__classical,saturation,brightness x0.78 + contrast x1.33 + saturation x0.71,0.0348,0.0109,0.1387,0.1277,processed/classical/in_val_02822__classical.jpg
+in_val_00126__classical,contrast,brightness x1.23 + contrast x1.25,0.0617,0.0111,0.1387,0.1275,processed/classical/in_val_00126__classical.jpg
+in_val_02424__classical,jpeg,contrast x1.19 + jpeg q60,0.0169,0.0226,0.15,0.1274,processed/classical/in_val_02424__classical.jpg
+in_val_04028__classical,brightness,crop 90% + brightness x0.83 + contrast x1.37,0.0353,0.0154,0.1426,0.1272,processed/classical/in_val_04028__classical.jpg
+in_val_04870__classical,crop,crop 94% + brightness x1.20 + saturation x1.37,0.0445,0.0156,0.1422,0.1265,processed/classical/in_val_04870__classical.jpg
+in_val_04062__classical,crop,crop 87% + brightness x1.12,0.045,0.0541,0.1806,0.1265,processed/classical/in_val_04062__classical.jpg
+in_val_04864__classical,contrast,brightness x1.25 + contrast x1.20,0.0802,0.0434,0.1696,0.1263,processed/classical/in_val_04864__classical.jpg
+in_val_03691__classical,brightness,brightness x1.29 + jpeg q64,0.0493,0.0045,0.1306,0.1262,processed/classical/in_val_03691__classical.jpg
+in_val_03495__classical,white_balance,brightness x1.19 + warmer 6%,0.0497,0.0022,0.1283,0.1261,processed/classical/in_val_03495__classical.jpg
+in_val_00022__classical,contrast,contrast x1.20,0.0242,0.053,0.179,0.1261,processed/classical/in_val_00022__classical.jpg
+in_val_00727__classical,jpeg,contrast x1.33 + jpeg q63,0.0504,0.0985,0.2243,0.1258,processed/classical/in_val_00727__classical.jpg
+in_val_03917__classical,crop,crop 92% + brightness x1.25,0.0306,0.0002,0.1259,0.1257,processed/classical/in_val_03917__classical.jpg
+in_val_02525__classical,contrast,contrast x1.19 + cooler 11%,0.0318,0.076,0.2015,0.1256,processed/classical/in_val_02525__classical.jpg
+in_val_01448__classical,saturation,brightness x1.27 + contrast x1.21 + saturation x0.70,0.05,0.312,0.4372,0.1252,processed/classical/in_val_01448__classical.jpg
+in_val_00768__classical,contrast,crop 85% + contrast x1.23,0.0185,0.0009,0.126,0.125,processed/classical/in_val_00768__classical.jpg
+in_val_01560__classical,contrast,contrast x1.27 + sharpen 78% + jpeg q63,0.0437,0.1137,0.2386,0.1249,processed/classical/in_val_01560__classical.jpg
+in_val_02859__classical,white_balance,crop 93% + contrast x1.37 + warmer 10%,0.0659,0.0009,0.1256,0.1247,processed/classical/in_val_02859__classical.jpg
+in_val_01947__classical,contrast,contrast x1.33,0.0606,0.0007,0.1251,0.1244,processed/classical/in_val_01947__classical.jpg
+in_val_01782__classical,contrast,contrast x1.35 + saturation x0.80,0.0292,0.1388,0.2622,0.1234,processed/classical/in_val_01782__classical.jpg
+in_val_04589__classical,contrast,contrast x1.35,0.0479,0.002,0.1253,0.1233,processed/classical/in_val_04589__classical.jpg
+in_val_04230__classical,contrast,contrast x1.21 + sharpen 138%,0.0922,0.054,0.177,0.123,processed/classical/in_val_04230__classical.jpg
+in_val_00030__classical,brightness,brightness x1.28 + saturation x1.22 + jpeg q51,0.0879,0.0077,0.1296,0.1219,processed/classical/in_val_00030__classical.jpg
+in_val_04212__classical,crop,crop 93% + contrast x1.18,0.0171,0.0563,0.1781,0.1219,processed/classical/in_val_04212__classical.jpg
+in_val_02686__classical,contrast,contrast x1.32,0.0368,0.4562,0.5777,0.1215,processed/classical/in_val_02686__classical.jpg
+in_val_02135__classical,jpeg,brightness x1.24 + jpeg q48,0.0542,0.026,0.1463,0.1203,processed/classical/in_val_02135__classical.jpg
+in_val_02615__classical,contrast,contrast x1.33 + saturation x0.67 + sharpen 55%,0.0751,0.0,0.1198,0.1198,processed/classical/in_val_02615__classical.jpg
+in_val_04822__classical,jpeg,brightness x1.26 + jpeg q50,0.0463,0.0022,0.1219,0.1197,processed/classical/in_val_04822__classical.jpg
+in_val_00893__classical,brightness,brightness x1.22,0.0387,0.058,0.1772,0.1192,processed/classical/in_val_00893__classical.jpg
+in_val_01763__classical,contrast,brightness x1.18 + contrast x1.39 + jpeg q46,0.0983,0.0026,0.1207,0.1181,processed/classical/in_val_01763__classical.jpg
+in_val_04546__classical,crop,crop 87% + contrast x1.21,0.0383,0.0121,0.1301,0.118,processed/classical/in_val_04546__classical.jpg
+in_val_01959__classical,jpeg,brightness x0.83 + contrast x1.30 + jpeg q42,0.0258,0.0042,0.1219,0.1177,processed/classical/in_val_01959__classical.jpg
+in_val_02796__classical,sharpen,contrast x1.40 + sharpen 77%,0.0354,0.5385,0.656,0.1175,processed/classical/in_val_02796__classical.jpg
+in_val_03121__classical,saturation,brightness x1.27 + saturation x0.65,0.0597,0.0005,0.1177,0.1172,processed/classical/in_val_03121__classical.jpg
+in_val_01461__classical,crop,crop 86% + contrast x1.22 + saturation x0.82,0.0206,0.0133,0.1294,0.1161,processed/classical/in_val_01461__classical.jpg
+in_val_03999__classical,white_balance,brightness x1.27 + warmer 6%,0.0495,0.0095,0.1255,0.116,processed/classical/in_val_03999__classical.jpg
+in_val_04493__classical,saturation,contrast x1.20 + cooler 9% + saturation x0.67,0.0391,0.2272,0.3423,0.1151,processed/classical/in_val_04493__classical.jpg
+in_val_00081__classical,contrast,contrast x1.30,0.0214,0.0261,0.1412,0.1151,processed/classical/in_val_00081__classical.jpg
+in_val_03525__classical,saturation,brightness x1.22 + saturation x0.68 + sharpen 96%,0.1148,0.0013,0.1163,0.115,processed/classical/in_val_03525__classical.jpg
+in_val_04283__classical,crop,crop 93% + brightness x1.26 + jpeg q64,0.0475,0.0126,0.1275,0.1149,processed/classical/in_val_04283__classical.jpg
+in_val_04517__classical,contrast,contrast x1.22,0.0217,0.0601,0.1749,0.1149,processed/classical/in_val_04517__classical.jpg
+in_val_03708__classical,contrast,contrast x1.27,0.0227,0.0153,0.1297,0.1144,processed/classical/in_val_03708__classical.jpg
+in_val_01294__classical,white_balance,brightness x1.21 + cooler 6%,0.0395,0.3141,0.4278,0.1138,processed/classical/in_val_01294__classical.jpg
+in_val_04103__classical,jpeg,contrast x1.35 + jpeg q46,0.0263,0.0011,0.1147,0.1135,processed/classical/in_val_04103__classical.jpg
+in_val_04958__classical,contrast,contrast x1.22,0.0278,0.0629,0.1763,0.1134,processed/classical/in_val_04958__classical.jpg
+in_val_00859__classical,crop,crop 86% + brightness x1.30,0.0436,0.0423,0.1555,0.1132,processed/classical/in_val_00859__classical.jpg
+in_val_00064__classical,brightness,brightness x1.19 + saturation x1.31 + sharpen 87%,0.0947,0.0,0.1128,0.1127,processed/classical/in_val_00064__classical.jpg
+in_val_04733__classical,saturation,contrast x1.23 + warmer 15% + saturation x1.36,0.1114,0.1071,0.2197,0.1127,processed/classical/in_val_04733__classical.jpg
+in_val_00546__classical,contrast,contrast x1.16 + warmer 7%,0.0255,0.0169,0.1295,0.1126,processed/classical/in_val_00546__classical.jpg
+in_val_02241__classical,jpeg,contrast x1.16 + warmer 14% + jpeg q51,0.0631,0.135,0.2476,0.1125,processed/classical/in_val_02241__classical.jpg
+in_val_01512__classical,crop,crop 91% + contrast x1.32,0.0272,0.0191,0.1309,0.1118,processed/classical/in_val_01512__classical.jpg
+in_val_00571__classical,jpeg,contrast x1.28 + jpeg q60,0.0256,0.0202,0.1317,0.1115,processed/classical/in_val_00571__classical.jpg
+in_val_04603__classical,sharpen,contrast x1.35 + sharpen 85%,0.0661,0.051,0.1618,0.1108,processed/classical/in_val_04603__classical.jpg
+in_val_04756__classical,saturation,brightness x1.23 + saturation x0.68,0.038,0.0017,0.1124,0.1107,processed/classical/in_val_04756__classical.jpg
+in_val_00794__classical,brightness,brightness x1.23 + saturation x0.68 + sharpen 139%,0.0636,0.4892,0.5991,0.11,processed/classical/in_val_00794__classical.jpg
+in_val_04226__classical,contrast,contrast x1.33,0.0239,0.1106,0.22,0.1095,processed/classical/in_val_04226__classical.jpg
+in_val_03343__classical,brightness,brightness x0.84 + contrast x1.20 + sharpen 125%,0.0701,0.1896,0.299,0.1094,processed/classical/in_val_03343__classical.jpg
+in_val_01233__classical,crop,crop 86% + contrast x1.17,0.0158,0.0396,0.149,0.1093,processed/classical/in_val_01233__classical.jpg
+in_val_04094__classical,contrast,contrast x1.32,0.0302,0.0604,0.1694,0.109,processed/classical/in_val_04094__classical.jpg
+in_val_00991__classical,crop,crop 85% + contrast x1.35,0.0623,0.0111,0.1199,0.1088,processed/classical/in_val_00991__classical.jpg
+in_val_00839__classical,crop,crop 86% + brightness x1.24 + contrast x1.39,0.1036,0.0179,0.1266,0.1087,processed/classical/in_val_00839__classical.jpg
+in_val_02066__classical,white_balance,crop 87% + contrast x1.19 + warmer 15%,0.0293,0.1286,0.2374,0.1087,processed/classical/in_val_02066__classical.jpg
+in_val_01928__classical,contrast,brightness x1.22 + contrast x1.22 + warmer 15%,0.0869,0.0103,0.119,0.1087,processed/classical/in_val_01928__classical.jpg
+in_val_03148__classical,saturation,crop 95% + contrast x1.28 + saturation x1.28,0.0408,0.001,0.1096,0.1086,processed/classical/in_val_03148__classical.jpg
+in_val_03912__classical,crop,crop 95% + brightness x1.14,0.0206,0.0099,0.1184,0.1086,processed/classical/in_val_03912__classical.jpg
+in_val_02460__classical,contrast,contrast x1.28 + sharpen 122%,0.082,0.0018,0.1104,0.1085,processed/classical/in_val_02460__classical.jpg
+in_val_02731__classical,saturation,crop 95% + brightness x1.28 + saturation x0.83,0.0303,0.0864,0.1943,0.1079,processed/classical/in_val_02731__classical.jpg
+in_val_00258__classical,brightness,brightness x1.26,0.047,0.1339,0.2417,0.1078,processed/classical/in_val_00258__classical.jpg
+in_val_00394__classical,saturation,contrast x1.23 + saturation x1.19,0.0312,0.0404,0.1479,0.1076,processed/classical/in_val_00394__classical.jpg
+in_val_00564__classical,contrast,crop 94% + contrast x1.33 + saturation x1.36,0.0761,0.1193,0.2267,0.1073,processed/classical/in_val_00564__classical.jpg
+in_val_02305__classical,brightness,brightness x1.20,0.0155,0.0068,0.1139,0.1072,processed/classical/in_val_02305__classical.jpg
+in_val_03209__classical,brightness,brightness x0.76,0.0235,0.0291,0.1352,0.1061,processed/classical/in_val_03209__classical.jpg
+in_val_01483__classical,brightness,brightness x1.23 + warmer 12%,0.0906,0.0051,0.1111,0.106,processed/classical/in_val_01483__classical.jpg
+in_val_00239__classical,saturation,brightness x1.30 + saturation x1.29,0.0828,0.0642,0.1701,0.1059,processed/classical/in_val_00239__classical.jpg
+in_val_04077__classical,brightness,brightness x1.23,0.0454,0.0029,0.1086,0.1057,processed/classical/in_val_04077__classical.jpg
+in_val_04165__classical,contrast,contrast x1.34 + sharpen 78%,0.0718,0.26,0.3656,0.1056,processed/classical/in_val_04165__classical.jpg
+in_val_01072__classical,sharpen,brightness x1.25 + sharpen 102% + jpeg q49,0.0569,0.0276,0.1326,0.1049,processed/classical/in_val_01072__classical.jpg
+in_val_02801__classical,contrast,contrast x1.24 + sharpen 93%,0.0678,0.015,0.1195,0.1045,processed/classical/in_val_02801__classical.jpg
+in_val_00860__classical,contrast,contrast x1.37 + jpeg q56,0.0258,0.0086,0.1121,0.1034,processed/classical/in_val_00860__classical.jpg
+in_val_03570__classical,saturation,crop 85% + brightness x1.16 + saturation x0.69,0.0382,0.0297,0.1325,0.1028,processed/classical/in_val_03570__classical.jpg
+in_val_02838__classical,contrast,contrast x1.18,0.0205,0.0814,0.1842,0.1028,processed/classical/in_val_02838__classical.jpg
+in_val_01111__classical,contrast,contrast x1.29 + sharpen 59%,0.0344,0.5108,0.6128,0.1019,processed/classical/in_val_01111__classical.jpg
+in_val_00382__classical,contrast,contrast x1.18 + saturation x0.78,0.0203,0.0787,0.18,0.1013,processed/classical/in_val_00382__classical.jpg
+in_val_04241__classical,contrast,contrast x1.30 + jpeg q52,0.0424,0.1006,0.2016,0.101,processed/classical/in_val_04241__classical.jpg
+in_val_00952__classical,jpeg,contrast x1.32 + jpeg q51,0.0516,0.0016,0.1018,0.1002,processed/classical/in_val_00952__classical.jpg
+in_val_00960__classical,jpeg,contrast x1.27 + jpeg q51,0.0475,0.2454,0.3451,0.0998,processed/classical/in_val_00960__classical.jpg
+in_val_01330__classical,crop,crop 86% + brightness x1.30,0.0495,0.0005,0.0999,0.0995,processed/classical/in_val_01330__classical.jpg
+in_val_00218__classical,brightness,brightness x1.28 + contrast x1.34,0.0777,0.011,0.1096,0.0986,processed/classical/in_val_00218__classical.jpg
+in_val_01253__classical,jpeg,brightness x1.19 + jpeg q64,0.0298,0.3016,0.4001,0.0986,processed/classical/in_val_01253__classical.jpg
+in_val_00841__classical,jpeg,contrast x1.39 + jpeg q54,0.0277,0.0068,0.1052,0.0984,processed/classical/in_val_00841__classical.jpg
+in_val_03342__classical,contrast,brightness x1.25 + contrast x1.22 + sharpen 58%,0.1275,0.0318,0.1298,0.0981,processed/classical/in_val_03342__classical.jpg
+in_val_02349__classical,contrast,contrast x1.20,0.0186,0.1207,0.2188,0.098,processed/classical/in_val_02349__classical.jpg
+in_val_01575__classical,crop,crop 94% + contrast x1.25 + saturation x1.24,0.027,0.0058,0.1035,0.0978,processed/classical/in_val_01575__classical.jpg
+in_val_04781__classical,contrast,contrast x1.29,0.0183,0.0501,0.1478,0.0977,processed/classical/in_val_04781__classical.jpg
+in_val_04994__classical,contrast,contrast x1.23,0.025,0.0296,0.127,0.0975,processed/classical/in_val_04994__classical.jpg
+in_val_01507__classical,brightness,brightness x1.25 + saturation x0.67 + sharpen 84%,0.1194,0.0023,0.0997,0.0974,processed/classical/in_val_01507__classical.jpg
+in_val_02364__classical,brightness,brightness x1.27 + contrast x1.24 + saturation x1.16,0.0374,0.5662,0.6635,0.0973,processed/classical/in_val_02364__classical.jpg
+in_val_01616__classical,white_balance,contrast x1.35 + cooler 8%,0.0598,0.0396,0.1367,0.0971,processed/classical/in_val_01616__classical.jpg
+in_val_02825__classical,crop,crop 90% + contrast x1.34,0.0272,0.0032,0.1003,0.0971,processed/classical/in_val_02825__classical.jpg
+in_val_02827__classical,contrast,crop 88% + contrast x1.26,0.0312,0.0223,0.1192,0.0969,processed/classical/in_val_02827__classical.jpg
+in_val_01974__classical,crop,crop 89% + contrast x1.19 + saturation x0.84,0.0156,0.068,0.1645,0.0965,processed/classical/in_val_01974__classical.jpg
+in_val_00365__classical,contrast,contrast x1.19 + sharpen 54%,0.0264,0.0125,0.1088,0.0963,processed/classical/in_val_00365__classical.jpg
+in_val_00305__classical,crop,crop 89% + contrast x1.38,0.0614,0.121,0.2169,0.0959,processed/classical/in_val_00305__classical.jpg
+in_val_00169__classical,sharpen,contrast x1.28 + sharpen 53%,0.044,0.0135,0.1094,0.0958,processed/classical/in_val_00169__classical.jpg
+in_val_04944__classical,crop,crop 90% + brightness x1.16,0.0237,0.0325,0.1283,0.0958,processed/classical/in_val_04944__classical.jpg
+in_val_04525__classical,crop,crop 86% + brightness x1.14 + contrast x1.18,0.0409,0.0445,0.1402,0.0957,processed/classical/in_val_04525__classical.jpg
+in_val_02899__classical,contrast,contrast x1.29 + warmer 13% + jpeg q63,0.1262,0.005,0.1004,0.0954,processed/classical/in_val_02899__classical.jpg
+in_val_01993__classical,brightness,brightness x1.23 + contrast x1.23 + jpeg q48,0.0463,0.0443,0.1392,0.0949,processed/classical/in_val_01993__classical.jpg
+in_val_01675__classical,white_balance,contrast x1.31 + warmer 6%,0.0351,0.0096,0.1044,0.0948,processed/classical/in_val_01675__classical.jpg
+in_val_03268__classical,contrast,contrast x1.29 + jpeg q49,0.0292,0.0014,0.0959,0.0945,processed/classical/in_val_03268__classical.jpg
+in_val_00578__classical,sharpen,contrast x1.24 + sharpen 64%,0.0383,0.0015,0.096,0.0945,processed/classical/in_val_00578__classical.jpg
+in_val_00996__classical,crop,crop 94% + brightness x1.18 + jpeg q57,0.0386,0.0093,0.1032,0.0939,processed/classical/in_val_00996__classical.jpg
+in_val_03838__classical,contrast,crop 88% + contrast x1.31,0.0568,0.0903,0.1839,0.0937,processed/classical/in_val_03838__classical.jpg
+in_val_02996__classical,contrast,contrast x1.21 + saturation x0.84,0.0257,0.0677,0.1613,0.0936,processed/classical/in_val_02996__classical.jpg
+in_val_00642__classical,white_balance,contrast x1.21 + warmer 8%,0.0399,0.0234,0.116,0.0926,processed/classical/in_val_00642__classical.jpg
+in_val_01313__classical,contrast,contrast x1.26 + saturation x0.84 + sharpen 66%,0.0621,0.0557,0.1469,0.0912,processed/classical/in_val_01313__classical.jpg
+in_val_04453__classical,contrast,contrast x1.30,0.0369,0.075,0.1658,0.0908,processed/classical/in_val_04453__classical.jpg
+in_val_04836__classical,crop,crop 87% + contrast x1.31,0.0313,0.0472,0.1376,0.0903,processed/classical/in_val_04836__classical.jpg
+in_val_02203__classical,contrast,contrast x1.39,0.0193,0.546,0.6362,0.0902,processed/classical/in_val_02203__classical.jpg
+in_val_00958__classical,contrast,contrast x1.23 + saturation x1.16,0.0237,0.0023,0.0919,0.0896,processed/classical/in_val_00958__classical.jpg
+in_val_01645__classical,crop,crop 87% + brightness x1.29,0.0349,0.0003,0.0899,0.0896,processed/classical/in_val_01645__classical.jpg
+in_val_01367__classical,contrast,contrast x1.26,0.0178,0.0047,0.0942,0.0895,processed/classical/in_val_01367__classical.jpg
+in_val_00049__classical,sharpen,contrast x1.32 + warmer 7% + sharpen 125%,0.0826,0.0255,0.1146,0.0891,processed/classical/in_val_00049__classical.jpg
+in_val_01397__classical,sharpen,crop 94% + sharpen 145%,0.0747,0.0397,0.1285,0.0888,processed/classical/in_val_01397__classical.jpg
+in_val_03685__classical,contrast,contrast x1.28 + saturation x1.36,0.0622,0.1078,0.1964,0.0886,processed/classical/in_val_03685__classical.jpg
+in_val_01129__classical,contrast,contrast x1.16 + saturation x1.29,0.0248,0.0031,0.0916,0.0885,processed/classical/in_val_01129__classical.jpg
+in_val_01781__classical,brightness,brightness x1.17 + jpeg q43,0.0235,0.0176,0.1061,0.0884,processed/classical/in_val_01781__classical.jpg
+in_val_01050__classical,sharpen,contrast x1.24 + sharpen 139%,0.1072,0.0108,0.0988,0.0881,processed/classical/in_val_01050__classical.jpg
+in_val_00560__classical,contrast,contrast x1.33,0.0407,0.0312,0.1188,0.0876,processed/classical/in_val_00560__classical.jpg
+in_val_02329__classical,brightness,crop 93% + brightness x1.26 + saturation x0.80,0.0441,0.0006,0.088,0.0874,processed/classical/in_val_02329__classical.jpg
+in_val_03319__classical,white_balance,brightness x0.82 + warmer 15%,0.0517,0.1112,0.1983,0.0871,processed/classical/in_val_03319__classical.jpg
+in_val_03265__classical,contrast,contrast x1.27,0.0222,0.0247,0.1118,0.087,processed/classical/in_val_03265__classical.jpg
+in_val_01324__classical,contrast,contrast x1.38,0.0278,0.3436,0.4304,0.0868,processed/classical/in_val_01324__classical.jpg
+in_val_03901__classical,crop,crop 88% + contrast x1.18,0.017,0.0567,0.1434,0.0867,processed/classical/in_val_03901__classical.jpg
+in_val_02929__classical,brightness,brightness x1.27 + saturation x0.68,0.0489,0.0134,0.1,0.0866,processed/classical/in_val_02929__classical.jpg
+in_val_00721__classical,brightness,crop 85% + brightness x1.24 + warmer 13%,0.0854,0.0072,0.0934,0.0861,processed/classical/in_val_00721__classical.jpg
+in_val_03298__classical,jpeg,contrast x1.27 + jpeg q64,0.0262,0.1058,0.1919,0.0861,processed/classical/in_val_03298__classical.jpg
+in_val_02754__classical,brightness,crop 93% + brightness x1.19 + sharpen 63%,0.0601,0.0105,0.0964,0.0859,processed/classical/in_val_02754__classical.jpg
+in_val_04363__classical,saturation,contrast x1.35 + saturation x1.20 + sharpen 137%,0.1287,0.0562,0.1418,0.0857,processed/classical/in_val_04363__classical.jpg
+in_val_03761__classical,white_balance,brightness x1.13 + warmer 9%,0.0291,0.0016,0.0872,0.0856,processed/classical/in_val_03761__classical.jpg
+in_val_03679__classical,brightness,brightness x1.26,0.0346,0.0123,0.0978,0.0855,processed/classical/in_val_03679__classical.jpg
+in_val_02172__classical,contrast,contrast x1.31 + cooler 15%,0.0734,0.0014,0.0866,0.0852,processed/classical/in_val_02172__classical.jpg
+in_val_02448__classical,sharpen,contrast x1.36 + sharpen 63%,0.0696,0.0,0.0848,0.0848,processed/classical/in_val_02448__classical.jpg
+in_val_02674__classical,saturation,contrast x1.38 + saturation x0.85,0.0327,0.0033,0.088,0.0846,processed/classical/in_val_02674__classical.jpg
+in_val_00636__classical,contrast,brightness x1.12 + contrast x1.27 + warmer 10%,0.0555,0.0168,0.1014,0.0846,processed/classical/in_val_00636__classical.jpg
+in_val_04037__classical,brightness,brightness x1.19,0.0347,0.0281,0.1126,0.0845,processed/classical/in_val_04037__classical.jpg
+in_val_03950__classical,contrast,contrast x1.29 + jpeg q63,0.03,0.01,0.0942,0.0842,processed/classical/in_val_03950__classical.jpg
+in_val_01243__classical,sharpen,crop 91% + brightness x1.30 + sharpen 90%,0.1044,0.0117,0.0958,0.0841,processed/classical/in_val_01243__classical.jpg
+in_val_02486__classical,crop,crop 93% + contrast x1.22 + jpeg q45,0.0232,0.0061,0.0901,0.084,processed/classical/in_val_02486__classical.jpg
+in_val_04376__classical,contrast,contrast x1.40 + saturation x0.72 + sharpen 109%,0.072,0.0,0.084,0.0839,processed/classical/in_val_04376__classical.jpg
+in_val_04903__classical,brightness,brightness x1.18 + jpeg q57,0.026,0.0071,0.0909,0.0839,processed/classical/in_val_04903__classical.jpg
+in_val_02363__classical,crop,crop 95% + contrast x1.25 + cooler 14%,0.0795,0.0341,0.1177,0.0836,processed/classical/in_val_02363__classical.jpg
+in_val_03043__classical,brightness,brightness x1.26 + sharpen 144%,0.1406,0.0077,0.0911,0.0834,processed/classical/in_val_03043__classical.jpg
+in_val_00649__classical,white_balance,contrast x1.26 + warmer 14% + sharpen 139%,0.1343,0.1866,0.2695,0.0829,processed/classical/in_val_00649__classical.jpg
+in_val_00007__classical,contrast,contrast x1.34 + cooler 7%,0.0269,0.0141,0.0969,0.0827,processed/classical/in_val_00007__classical.jpg
+in_val_02082__classical,saturation,brightness x1.30 + saturation x0.66 + jpeg q56,0.0609,0.0051,0.0876,0.0825,processed/classical/in_val_02082__classical.jpg
+in_val_03899__classical,contrast,contrast x1.30,0.0374,0.0035,0.086,0.0825,processed/classical/in_val_03899__classical.jpg
+in_val_02408__classical,jpeg,contrast x1.20 + warmer 9% + jpeg q47,0.0448,0.0008,0.0827,0.0819,processed/classical/in_val_02408__classical.jpg
+in_val_01227__classical,sharpen,crop 94% + brightness x1.29 + sharpen 76%,0.0985,0.0004,0.0823,0.0819,processed/classical/in_val_01227__classical.jpg
+in_val_01527__classical,saturation,contrast x1.20 + saturation x1.37,0.0632,0.0515,0.1331,0.0816,processed/classical/in_val_01527__classical.jpg
+in_val_02406__classical,brightness,brightness x1.28,0.0434,0.0014,0.0825,0.0811,processed/classical/in_val_02406__classical.jpg
+in_val_04377__classical,brightness,crop 89% + brightness x1.27,0.0304,0.0076,0.0886,0.081,processed/classical/in_val_04377__classical.jpg
+in_val_01360__classical,sharpen,brightness x1.24 + sharpen 68%,0.0506,0.73,0.8109,0.081,processed/classical/in_val_01360__classical.jpg
+in_val_02128__classical,brightness,brightness x0.79,0.0265,0.217,0.2976,0.0806,processed/classical/in_val_02128__classical.jpg
+in_val_00165__classical,contrast,contrast x1.35,0.0411,0.0139,0.0943,0.0804,processed/classical/in_val_00165__classical.jpg
+in_val_01906__classical,contrast,contrast x1.19,0.0184,0.0391,0.1189,0.0798,processed/classical/in_val_01906__classical.jpg
+in_val_00775__classical,saturation,brightness x1.24 + contrast x1.26 + saturation x0.79,0.072,0.0303,0.1099,0.0796,processed/classical/in_val_00775__classical.jpg
+in_val_01215__classical,contrast,contrast x1.34 + sharpen 91%,0.061,0.0106,0.09,0.0793,processed/classical/in_val_01215__classical.jpg
+in_val_02077__classical,saturation,brightness x1.17 + saturation x1.39 + jpeg q48,0.0636,0.0083,0.0874,0.0791,processed/classical/in_val_02077__classical.jpg
+in_val_03686__classical,contrast,crop 90% + contrast x1.27 + saturation x1.33,0.0346,0.0614,0.14,0.0786,processed/classical/in_val_03686__classical.jpg
+in_val_00486__classical,brightness,brightness x1.21,0.0511,0.0737,0.1522,0.0784,processed/classical/in_val_00486__classical.jpg
+in_val_01235__classical,contrast,crop 95% + contrast x1.34 + saturation x1.34,0.0426,0.0797,0.1576,0.0779,processed/classical/in_val_01235__classical.jpg
+in_val_00097__classical,brightness,brightness x1.21 + saturation x1.35,0.0693,0.0279,0.1058,0.0779,processed/classical/in_val_00097__classical.jpg
+in_val_04687__classical,crop,crop 88% + brightness x1.19 + jpeg q61,0.0317,0.0107,0.0883,0.0776,processed/classical/in_val_04687__classical.jpg
+in_val_00045__classical,crop,crop 86% + contrast x1.31 + sharpen 79%,0.0447,0.0288,0.106,0.0772,processed/classical/in_val_00045__classical.jpg
+in_val_00895__classical,brightness,brightness x0.78 + contrast x1.23 + sharpen 147%,0.0527,0.0327,0.1096,0.077,processed/classical/in_val_00895__classical.jpg
+in_val_03149__classical,jpeg,crop 86% + contrast x1.38 + jpeg q56,0.0359,0.0984,0.1753,0.0769,processed/classical/in_val_03149__classical.jpg
+in_val_02178__classical,contrast,contrast x1.25 + sharpen 125%,0.076,0.0086,0.0853,0.0767,processed/classical/in_val_02178__classical.jpg
+in_val_04367__classical,contrast,contrast x1.22 + jpeg q44,0.017,0.0052,0.0816,0.0764,processed/classical/in_val_04367__classical.jpg
+in_val_04085__classical,crop,crop 88% + contrast x1.28 + sharpen 77%,0.0808,0.0743,0.1505,0.0763,processed/classical/in_val_04085__classical.jpg
+in_val_01471__classical,contrast,crop 92% + contrast x1.25 + warmer 9%,0.0591,0.0261,0.1019,0.0758,processed/classical/in_val_01471__classical.jpg
+in_val_00760__classical,crop,crop 86% + contrast x1.30,0.0227,0.0007,0.0764,0.0757,processed/classical/in_val_00760__classical.jpg
+in_val_02255__classical,jpeg,brightness x1.29 + jpeg q61,0.0978,0.0598,0.1353,0.0755,processed/classical/in_val_02255__classical.jpg
+in_val_00106__classical,brightness,brightness x1.20,0.0456,0.0001,0.0756,0.0755,processed/classical/in_val_00106__classical.jpg
+in_val_02587__classical,saturation,contrast x1.21 + saturation x1.37,0.1455,0.0006,0.0759,0.0753,processed/classical/in_val_02587__classical.jpg
+in_val_03781__classical,crop,crop 87% + brightness x1.27 + contrast x1.25,0.0516,0.0247,0.0995,0.0748,processed/classical/in_val_03781__classical.jpg
+in_val_04267__classical,contrast,contrast x1.29,0.0244,0.0,0.0748,0.0747,processed/classical/in_val_04267__classical.jpg
+in_val_03458__classical,sharpen,brightness x1.19 + sharpen 108% + jpeg q58,0.1004,0.0384,0.113,0.0746,processed/classical/in_val_03458__classical.jpg
+in_val_00600__classical,brightness,crop 86% + brightness x1.27,0.0528,0.0693,0.1439,0.0746,processed/classical/in_val_00600__classical.jpg
+in_val_04966__classical,crop,crop 91% + contrast x1.33 + warmer 12%,0.0889,0.0221,0.0966,0.0746,processed/classical/in_val_04966__classical.jpg
+in_val_02440__classical,contrast,brightness x0.84 + contrast x1.40 + warmer 14%,0.0926,0.0017,0.0761,0.0744,processed/classical/in_val_02440__classical.jpg
+in_val_04684__classical,contrast,contrast x1.36,0.0337,0.0148,0.0891,0.0744,processed/classical/in_val_04684__classical.jpg
+in_val_00885__classical,contrast,contrast x1.27,0.0192,0.0028,0.0771,0.0743,processed/classical/in_val_00885__classical.jpg
+in_val_00941__classical,contrast,contrast x1.39,0.04,0.0335,0.1072,0.0737,processed/classical/in_val_00941__classical.jpg
+in_val_00519__classical,sharpen,contrast x1.15 + sharpen 67%,0.0378,0.0723,0.146,0.0737,processed/classical/in_val_00519__classical.jpg
+in_val_04089__classical,contrast,brightness x0.88 + contrast x1.39,0.0405,0.0003,0.0739,0.0736,processed/classical/in_val_04089__classical.jpg
+in_val_01908__classical,contrast,brightness x0.77 + contrast x1.28 + sharpen 71%,0.0461,0.0168,0.0903,0.0735,processed/classical/in_val_01908__classical.jpg
+in_val_04361__classical,crop,crop 88% + contrast x1.26 + saturation x0.79,0.0275,0.0345,0.1077,0.0732,processed/classical/in_val_04361__classical.jpg
+in_val_04726__classical,jpeg,brightness x1.25 + jpeg q52,0.0353,0.0003,0.0733,0.073,processed/classical/in_val_04726__classical.jpg
+in_val_03747__classical,sharpen,brightness x1.20 + sharpen 61%,0.0553,0.0156,0.0885,0.0729,processed/classical/in_val_03747__classical.jpg
+in_val_00679__classical,brightness,brightness x1.24,0.0296,0.0003,0.073,0.0727,processed/classical/in_val_00679__classical.jpg
+in_val_03745__classical,brightness,brightness x1.25,0.0541,0.0022,0.0747,0.0725,processed/classical/in_val_03745__classical.jpg
+in_val_04189__classical,crop,crop 92% + contrast x1.39,0.0212,0.4894,0.5616,0.0723,processed/classical/in_val_04189__classical.jpg
+in_val_04862__classical,crop,crop 94% + contrast x1.38,0.0436,0.0132,0.0855,0.0723,processed/classical/in_val_04862__classical.jpg
+in_val_02898__classical,brightness,brightness x1.27,0.0439,0.0016,0.0738,0.0721,processed/classical/in_val_02898__classical.jpg
+in_val_01098__classical,jpeg,contrast x1.22 + jpeg q47,0.028,0.0028,0.0748,0.072,processed/classical/in_val_01098__classical.jpg
+in_val_03115__classical,crop,crop 90% + contrast x1.22,0.0159,0.0234,0.0952,0.0718,processed/classical/in_val_03115__classical.jpg
+in_val_01976__classical,crop,crop 87% + brightness x1.26,0.0489,0.0371,0.1088,0.0716,processed/classical/in_val_01976__classical.jpg
+in_val_02928__classical,saturation,contrast x1.26 + saturation x0.74,0.0204,0.0005,0.0721,0.0716,processed/classical/in_val_02928__classical.jpg
+in_val_02647__classical,contrast,brightness x0.88 + contrast x1.36,0.0264,0.1678,0.2394,0.0716,processed/classical/in_val_02647__classical.jpg
+in_val_00278__classical,contrast,contrast x1.30 + saturation x1.26 + sharpen 135%,0.0595,0.0,0.0715,0.0715,processed/classical/in_val_00278__classical.jpg
+in_val_04718__classical,white_balance,brightness x1.24 + warmer 7%,0.0549,0.0424,0.1138,0.0714,processed/classical/in_val_04718__classical.jpg
+in_val_01830__classical,saturation,contrast x1.18 + saturation x1.21,0.031,0.0169,0.0881,0.0711,processed/classical/in_val_01830__classical.jpg
+in_val_00293__classical,brightness,brightness x1.18,0.0393,0.0624,0.1333,0.0709,processed/classical/in_val_00293__classical.jpg
+in_val_04537__classical,sharpen,brightness x1.29 + contrast x1.18 + sharpen 74%,0.1657,0.005,0.0757,0.0707,processed/classical/in_val_04537__classical.jpg
+in_val_00847__classical,brightness,brightness x1.21,0.0295,0.004,0.0747,0.0707,processed/classical/in_val_00847__classical.jpg
+in_val_03059__classical,contrast,contrast x1.27,0.025,0.0131,0.0837,0.0706,processed/classical/in_val_03059__classical.jpg
+in_val_00137__classical,brightness,brightness x1.30 + sharpen 64%,0.063,0.0495,0.1201,0.0706,processed/classical/in_val_00137__classical.jpg
+in_val_02449__classical,crop,crop 93% + contrast x1.32,0.0362,0.0016,0.0721,0.0705,processed/classical/in_val_02449__classical.jpg
+in_val_02177__classical,saturation,brightness x0.81 + contrast x1.26 + saturation x0.65,0.0332,0.0043,0.0747,0.0704,processed/classical/in_val_02177__classical.jpg
+in_val_00621__classical,crop,crop 94% + contrast x1.38,0.0426,0.005,0.0753,0.0703,processed/classical/in_val_00621__classical.jpg
+in_val_01407__classical,jpeg,brightness x1.24 + jpeg q52,0.0875,0.0005,0.0706,0.0701,processed/classical/in_val_01407__classical.jpg
+in_val_02988__classical,contrast,contrast x1.18 + saturation x1.23,0.0373,0.0138,0.0838,0.07,processed/classical/in_val_02988__classical.jpg
+in_val_02263__classical,contrast,brightness x1.26 + contrast x1.33 + saturation x0.83,0.107,0.0328,0.1028,0.0699,processed/classical/in_val_02263__classical.jpg
+in_val_04117__classical,white_balance,contrast x1.38 + cooler 11%,0.0622,0.0039,0.0736,0.0697,processed/classical/in_val_04117__classical.jpg
+in_val_04620__classical,jpeg,contrast x1.23 + cooler 8% + jpeg q62,0.0423,0.001,0.0704,0.0694,processed/classical/in_val_04620__classical.jpg
+in_val_02540__classical,crop,crop 87% + contrast x1.38,0.0414,0.0046,0.074,0.0693,processed/classical/in_val_02540__classical.jpg
+in_val_03622__classical,jpeg,contrast x1.25 + sharpen 146% + jpeg q44,0.2435,0.0027,0.0718,0.0691,processed/classical/in_val_03622__classical.jpg
+in_val_02570__classical,contrast,contrast x1.34,0.038,0.0031,0.0722,0.069,processed/classical/in_val_02570__classical.jpg
+in_val_00307__classical,jpeg,contrast x1.26 + jpeg q62,0.0211,0.0558,0.1246,0.0688,processed/classical/in_val_00307__classical.jpg
+in_val_04455__classical,contrast,contrast x1.31,0.0173,0.0014,0.0697,0.0683,processed/classical/in_val_04455__classical.jpg
+in_val_04223__classical,brightness,brightness x1.29,0.0179,0.5574,0.6257,0.0683,processed/classical/in_val_04223__classical.jpg
+in_val_01999__classical,crop,crop 95% + contrast x1.40,0.0346,0.0049,0.073,0.0681,processed/classical/in_val_01999__classical.jpg
+in_val_00533__classical,contrast,contrast x1.31 + warmer 7%,0.0372,0.15,0.2181,0.0681,processed/classical/in_val_00533__classical.jpg
+in_val_04666__classical,brightness,brightness x1.27 + jpeg q60,0.062,0.1548,0.2227,0.068,processed/classical/in_val_04666__classical.jpg
+in_val_00633__classical,jpeg,contrast x1.20 + jpeg q62,0.0209,0.0375,0.1055,0.0679,processed/classical/in_val_00633__classical.jpg
+in_val_04508__classical,contrast,contrast x1.28,0.0389,0.0018,0.0695,0.0677,processed/classical/in_val_04508__classical.jpg
+in_val_00455__classical,crop,crop 92% + contrast x1.30,0.027,0.0189,0.0866,0.0677,processed/classical/in_val_00455__classical.jpg
+in_val_00441__classical,brightness,brightness x1.29,0.0443,0.0119,0.0795,0.0676,processed/classical/in_val_00441__classical.jpg
+in_val_02110__classical,brightness,brightness x1.19 + contrast x1.39,0.0843,0.0011,0.0686,0.0675,processed/classical/in_val_02110__classical.jpg
+in_val_04504__classical,jpeg,crop 89% + brightness x1.17 + jpeg q61,0.0239,0.0249,0.0923,0.0674,processed/classical/in_val_04504__classical.jpg
+in_val_01166__classical,contrast,crop 90% + contrast x1.34,0.0258,0.0022,0.0695,0.0673,processed/classical/in_val_01166__classical.jpg
+in_val_03049__classical,jpeg,contrast x1.37 + jpeg q49,0.0622,0.0019,0.0692,0.0672,processed/classical/in_val_03049__classical.jpg
+in_val_02056__classical,contrast,contrast x1.30 + jpeg q64,0.0248,0.0001,0.0668,0.0667,processed/classical/in_val_02056__classical.jpg
+in_val_00641__classical,contrast,contrast x1.28,0.0215,0.0054,0.072,0.0666,processed/classical/in_val_00641__classical.jpg
+in_val_04366__classical,brightness,brightness x1.17,0.0174,0.0965,0.1624,0.0658,processed/classical/in_val_04366__classical.jpg
+in_val_04305__classical,contrast,contrast x1.37 + sharpen 105%,0.0566,0.1424,0.2079,0.0655,processed/classical/in_val_04305__classical.jpg
+in_val_02782__classical,crop,crop 86% + contrast x1.25,0.0311,0.0245,0.0894,0.0649,processed/classical/in_val_02782__classical.jpg
+in_val_00150__classical,jpeg,contrast x1.19 + jpeg q59,0.0178,0.0709,0.1356,0.0647,processed/classical/in_val_00150__classical.jpg
+in_val_02877__classical,sharpen,brightness x1.14 + sharpen 74%,0.0449,0.0016,0.0663,0.0646,processed/classical/in_val_02877__classical.jpg
+in_val_01424__classical,contrast,contrast x1.32,0.0409,0.001,0.0656,0.0646,processed/classical/in_val_01424__classical.jpg
+in_val_04518__classical,brightness,crop 86% + brightness x1.27,0.0411,0.0013,0.0659,0.0646,processed/classical/in_val_04518__classical.jpg
+in_val_00115__classical,jpeg,warmer 9% + jpeg q41,0.0493,0.0468,0.1114,0.0646,processed/classical/in_val_00115__classical.jpg
+in_val_01469__classical,saturation,contrast x1.38 + saturation x1.16,0.0716,0.0069,0.0709,0.064,processed/classical/in_val_01469__classical.jpg
+in_val_03443__classical,crop,crop 93% + brightness x1.30,0.0267,0.166,0.2295,0.0635,processed/classical/in_val_03443__classical.jpg
+in_val_02786__classical,sharpen,brightness x1.23 + sharpen 119%,0.0699,0.0186,0.082,0.0634,processed/classical/in_val_02786__classical.jpg
+in_val_01571__classical,brightness,brightness x1.21 + saturation x0.68,0.0316,0.0575,0.1207,0.0633,processed/classical/in_val_01571__classical.jpg
+in_val_00595__classical,contrast,brightness x1.29 + contrast x1.24,0.0937,0.1355,0.1987,0.0632,processed/classical/in_val_00595__classical.jpg
+in_val_01247__classical,jpeg,contrast x1.30 + sharpen 90% + jpeg q59,0.0768,0.0,0.0626,0.0626,processed/classical/in_val_01247__classical.jpg
+in_val_04930__classical,contrast,contrast x1.22 + jpeg q49,0.0179,0.287,0.3492,0.0622,processed/classical/in_val_04930__classical.jpg
+in_val_00778__classical,contrast,brightness x1.14 + contrast x1.19,0.0393,0.0396,0.1017,0.0621,processed/classical/in_val_00778__classical.jpg
+in_val_04552__classical,contrast,contrast x1.32,0.043,0.0084,0.0704,0.062,processed/classical/in_val_04552__classical.jpg
+in_val_04644__classical,crop,crop 90% + brightness x1.15,0.0299,0.0503,0.1122,0.0619,processed/classical/in_val_04644__classical.jpg
+in_val_01110__classical,jpeg,contrast x1.28 + saturation x0.79 + jpeg q65,0.0395,0.0118,0.0736,0.0619,processed/classical/in_val_01110__classical.jpg
+in_val_04592__classical,brightness,crop 87% + brightness x0.81,0.0158,0.075,0.1368,0.0618,processed/classical/in_val_04592__classical.jpg
+in_val_02053__classical,white_balance,contrast x1.37 + cooler 8%,0.051,0.0065,0.0682,0.0617,processed/classical/in_val_02053__classical.jpg
+in_val_00445__classical,saturation,contrast x1.39 + saturation x1.18,0.0244,0.4674,0.5287,0.0613,processed/classical/in_val_00445__classical.jpg
+in_val_01430__classical,crop,crop 88% + contrast x1.37 + warmer 7%,0.0688,0.035,0.0963,0.0613,processed/classical/in_val_01430__classical.jpg
+in_val_01936__classical,contrast,contrast x1.25,0.0275,0.0319,0.0928,0.0609,processed/classical/in_val_01936__classical.jpg
+in_val_02254__classical,contrast,contrast x1.36,0.0289,0.547,0.6078,0.0608,processed/classical/in_val_02254__classical.jpg
+in_val_01681__classical,crop,crop 90% + brightness x1.28 + contrast x1.15,0.0473,0.0281,0.0888,0.0607,processed/classical/in_val_01681__classical.jpg
+in_val_02011__classical,sharpen,crop 95% + contrast x1.32 + sharpen 148%,0.0687,0.0047,0.0649,0.0602,processed/classical/in_val_02011__classical.jpg
+in_val_03290__classical,contrast,contrast x1.21 + warmer 9%,0.0374,0.0075,0.0668,0.0592,processed/classical/in_val_03290__classical.jpg
+in_val_02186__classical,contrast,contrast x1.24 + sharpen 68%,0.0505,0.0078,0.0669,0.0591,processed/classical/in_val_02186__classical.jpg
+in_val_01409__classical,contrast,contrast x1.35,0.025,0.0853,0.1441,0.0588,processed/classical/in_val_01409__classical.jpg
+in_val_04682__classical,sharpen,brightness x1.16 + sharpen 122%,0.0477,0.009,0.0678,0.0588,processed/classical/in_val_04682__classical.jpg
+in_val_01799__classical,brightness,brightness x1.27,0.0636,0.0022,0.061,0.0588,processed/classical/in_val_01799__classical.jpg
+in_val_01757__classical,brightness,brightness x1.28 + jpeg q60,0.0421,0.0058,0.0646,0.0588,processed/classical/in_val_01757__classical.jpg
+in_val_01889__classical,crop,crop 95% + brightness x0.85,0.019,0.1238,0.1824,0.0586,processed/classical/in_val_01889__classical.jpg
+in_val_01230__classical,jpeg,crop 91% + brightness x1.17 + jpeg q44,0.0175,0.0089,0.0672,0.0583,processed/classical/in_val_01230__classical.jpg
+in_val_03166__classical,white_balance,contrast x1.35 + warmer 6% + sharpen 77%,0.0633,0.0026,0.0608,0.0582,processed/classical/in_val_03166__classical.jpg
+in_val_02896__classical,crop,crop 90% + contrast x1.35,0.038,0.0008,0.059,0.0582,processed/classical/in_val_02896__classical.jpg
+in_val_03539__classical,contrast,brightness x0.85 + contrast x1.36,0.033,0.0069,0.0649,0.0581,processed/classical/in_val_03539__classical.jpg
+in_val_04833__classical,contrast,contrast x1.39,0.0386,0.0055,0.0634,0.0579,processed/classical/in_val_04833__classical.jpg
+in_val_03300__classical,contrast,contrast x1.31 + saturation x0.69,0.0744,0.0223,0.08,0.0576,processed/classical/in_val_03300__classical.jpg
+in_val_04444__classical,jpeg,brightness x1.26 + sharpen 83% + jpeg q63,0.039,0.5793,0.6369,0.0576,processed/classical/in_val_04444__classical.jpg
+in_val_01339__classical,white_balance,contrast x1.40 + warmer 14%,0.0534,0.1165,0.1741,0.0576,processed/classical/in_val_01339__classical.jpg
+in_val_00972__classical,jpeg,brightness x1.25 + warmer 9% + jpeg q47,0.0461,0.0092,0.0668,0.0576,processed/classical/in_val_00972__classical.jpg
+in_val_01546__classical,contrast,crop 90% + contrast x1.22 + sharpen 113%,0.0387,0.0145,0.0717,0.0573,processed/classical/in_val_01546__classical.jpg
+in_val_03184__classical,contrast,contrast x1.37,0.0249,0.0035,0.0607,0.0571,processed/classical/in_val_03184__classical.jpg
+in_val_04140__classical,brightness,brightness x1.13 + warmer 14%,0.0641,0.0206,0.0777,0.0571,processed/classical/in_val_04140__classical.jpg
+in_val_04256__classical,jpeg,contrast x1.16 + jpeg q40,0.0188,0.0018,0.0588,0.057,processed/classical/in_val_04256__classical.jpg
+in_val_02847__classical,jpeg,brightness x1.22 + jpeg q53,0.067,0.0162,0.0731,0.0569,processed/classical/in_val_02847__classical.jpg
+in_val_00444__classical,sharpen,brightness x1.30 + warmer 14% + sharpen 140%,0.1834,0.322,0.3786,0.0566,processed/classical/in_val_00444__classical.jpg
+in_val_04860__classical,contrast,contrast x1.15,0.0215,0.0116,0.0681,0.0565,processed/classical/in_val_04860__classical.jpg
+in_val_04301__classical,saturation,brightness x1.30 + saturation x1.20,0.0732,0.0206,0.0771,0.0565,processed/classical/in_val_04301__classical.jpg
+in_val_04793__classical,contrast,contrast x1.25 + jpeg q60,0.018,0.0335,0.09,0.0564,processed/classical/in_val_04793__classical.jpg
+in_val_04322__classical,brightness,brightness x1.19 + saturation x1.37,0.0474,0.0026,0.0589,0.0563,processed/classical/in_val_04322__classical.jpg
+in_val_00153__classical,jpeg,crop 89% + brightness x1.18 + jpeg q47,0.0168,0.0082,0.0643,0.0562,processed/classical/in_val_00153__classical.jpg
+in_val_03396__classical,contrast,contrast x1.36 + warmer 6% + sharpen 148%,0.2629,0.0086,0.0648,0.0562,processed/classical/in_val_03396__classical.jpg
+in_val_01226__classical,contrast,crop 93% + contrast x1.34 + saturation x1.24,0.0492,0.0033,0.0594,0.0562,processed/classical/in_val_01226__classical.jpg
+in_val_04780__classical,contrast,contrast x1.21,0.0281,0.1778,0.2339,0.056,processed/classical/in_val_04780__classical.jpg
+in_val_03462__classical,saturation,brightness x1.18 + saturation x1.37,0.0366,0.0233,0.0792,0.0559,processed/classical/in_val_03462__classical.jpg
+in_val_02607__classical,contrast,contrast x1.35 + jpeg q40,0.0302,0.0664,0.1223,0.0559,processed/classical/in_val_02607__classical.jpg
+in_val_01390__classical,sharpen,brightness x1.18 + sharpen 62%,0.0467,0.0062,0.062,0.0558,processed/classical/in_val_01390__classical.jpg
+in_val_03375__classical,contrast,contrast x1.32 + jpeg q46,0.0379,0.0074,0.0629,0.0555,processed/classical/in_val_03375__classical.jpg
+in_val_03514__classical,jpeg,contrast x1.28 + jpeg q62,0.0256,0.0007,0.0562,0.0555,processed/classical/in_val_03514__classical.jpg
+in_val_03609__classical,jpeg,brightness x1.19 + contrast x1.20 + jpeg q48,0.0361,0.0093,0.0648,0.0555,processed/classical/in_val_03609__classical.jpg
+in_val_02338__classical,contrast,crop 90% + contrast x1.38,0.0531,0.0009,0.056,0.055,processed/classical/in_val_02338__classical.jpg
+in_val_03705__classical,brightness,crop 95% + brightness x1.26 + warmer 14%,0.1124,0.2317,0.2866,0.0549,processed/classical/in_val_03705__classical.jpg
+in_val_04250__classical,contrast,crop 94% + contrast x1.18,0.0212,0.015,0.0698,0.0548,processed/classical/in_val_04250__classical.jpg
+in_val_01677__classical,brightness,brightness x1.18,0.0257,0.098,0.1528,0.0547,processed/classical/in_val_01677__classical.jpg
+in_val_04345__classical,brightness,brightness x1.28 + saturation x1.28,0.0366,0.085,0.1396,0.0546,processed/classical/in_val_04345__classical.jpg
+in_val_04947__classical,saturation,contrast x1.34 + saturation x0.79,0.0362,0.0175,0.072,0.0546,processed/classical/in_val_04947__classical.jpg
+in_val_03857__classical,crop,crop 87% + brightness x1.16 + jpeg q44,0.0343,0.017,0.0715,0.0545,processed/classical/in_val_03857__classical.jpg
+in_val_02299__classical,brightness,brightness x0.81 + sharpen 141%,0.082,0.4238,0.4781,0.0543,processed/classical/in_val_02299__classical.jpg
+in_val_03323__classical,contrast,contrast x1.25,0.0224,0.0073,0.0615,0.0542,processed/classical/in_val_03323__classical.jpg
+in_val_01169__classical,brightness,brightness x1.17 + jpeg q46,0.0344,0.3375,0.3917,0.0542,processed/classical/in_val_01169__classical.jpg
+in_val_01895__classical,crop,crop 91% + brightness x0.77 + jpeg q60,0.0263,0.2703,0.3242,0.0538,processed/classical/in_val_01895__classical.jpg
+in_val_02727__classical,crop,crop 93% + brightness x0.75 + contrast x1.38,0.0276,0.0016,0.0553,0.0536,processed/classical/in_val_02727__classical.jpg
+in_val_02528__classical,brightness,brightness x1.28,0.0439,0.02,0.0734,0.0535,processed/classical/in_val_02528__classical.jpg
+in_val_00351__classical,brightness,crop 87% + brightness x0.82 + sharpen 115%,0.0433,0.0688,0.1216,0.0528,processed/classical/in_val_00351__classical.jpg
+in_val_04086__classical,contrast,contrast x1.15 + jpeg q46,0.0193,0.0121,0.0648,0.0527,processed/classical/in_val_04086__classical.jpg
+in_val_03021__classical,sharpen,brightness x1.19 + sharpen 65%,0.0345,0.0005,0.0531,0.0526,processed/classical/in_val_03021__classical.jpg
+in_val_02539__classical,white_balance,contrast x1.20 + warmer 10% + saturation x0.80,0.04,0.0148,0.0673,0.0525,processed/classical/in_val_02539__classical.jpg
+in_val_04806__classical,crop,crop 86% + contrast x1.25,0.0193,0.016,0.0681,0.0521,processed/classical/in_val_04806__classical.jpg
+in_val_03269__classical,saturation,crop 86% + brightness x1.27 + saturation x1.30,0.0444,0.0412,0.0933,0.0521,processed/classical/in_val_03269__classical.jpg
+in_val_04265__classical,crop,crop 88% + contrast x1.27,0.0218,0.1539,0.206,0.0521,processed/classical/in_val_04265__classical.jpg
+in_val_00784__classical,contrast,brightness x0.84 + contrast x1.31,0.0241,0.0215,0.0735,0.052,processed/classical/in_val_00784__classical.jpg
+in_val_01948__classical,brightness,crop 95% + brightness x1.20,0.0376,0.0031,0.0548,0.0516,processed/classical/in_val_01948__classical.jpg
+in_val_04289__classical,sharpen,brightness x1.29 + sharpen 61%,0.0449,0.0213,0.0727,0.0514,processed/classical/in_val_04289__classical.jpg
+in_val_03728__classical,saturation,brightness x1.29 + saturation x0.82,0.0346,0.0215,0.0727,0.0512,processed/classical/in_val_03728__classical.jpg
+in_val_01863__classical,sharpen,contrast x1.18 + sharpen 81%,0.0557,0.0022,0.0533,0.0511,processed/classical/in_val_01863__classical.jpg
+in_val_02292__classical,contrast,contrast x1.34 + sharpen 115%,0.0739,0.0065,0.0574,0.051,processed/classical/in_val_02292__classical.jpg
+in_val_00338__classical,brightness,brightness x1.24,0.0453,0.009,0.0599,0.0509,processed/classical/in_val_00338__classical.jpg
+in_val_01721__classical,jpeg,contrast x1.18 + cooler 9% + jpeg q47,0.0476,0.0011,0.0518,0.0507,processed/classical/in_val_01721__classical.jpg
+in_val_01795__classical,brightness,brightness x1.24 + sharpen 83%,0.0516,0.0833,0.1339,0.0505,processed/classical/in_val_01795__classical.jpg
+in_val_01095__classical,white_balance,brightness x1.30 + warmer 7%,0.0569,0.0015,0.0521,0.0505,processed/classical/in_val_01095__classical.jpg
+in_val_03347__classical,brightness,crop 85% + brightness x1.26,0.0432,0.0,0.0506,0.0505,processed/classical/in_val_03347__classical.jpg
+in_val_00231__classical,jpeg,contrast x1.19 + jpeg q47,0.0172,0.002,0.0524,0.0505,processed/classical/in_val_00231__classical.jpg
+in_val_03946__classical,crop,crop 90% + brightness x1.28,0.0689,0.0093,0.0596,0.0503,processed/classical/in_val_03946__classical.jpg
+in_val_03106__classical,contrast,contrast x1.26 + saturation x1.35,0.0465,0.0041,0.0543,0.0502,processed/classical/in_val_03106__classical.jpg
+in_val_03424__classical,crop,crop 92% + contrast x1.39,0.0435,0.0234,0.0734,0.05,processed/classical/in_val_03424__classical.jpg

@@ -1,0 +1,42 @@
+# Same as clip_probe_ordinal.yaml, but the head reads the class token from
+# blocks 8, 12, 16, 20 and 24 instead of the final embedding.
+
+run_name: clip_probe_layers_ordinal
+data_config: configs/data.yaml
+metadata:
+  - data/processed/metadata_real.csv
+  - data/processed/metadata_classical.csv
+  - data/processed/metadata_diffusion.csv
+
+model: clip_probe
+model_kwargs:
+  arch: ViT-L-14
+  pretrained: openai
+  normalize: true
+  cache_dir: null
+  half: true
+  quick_gelu: true       # OpenAI weights need QuickGELU; predict.py reads it from here
+  feature_scale: null    # null = sqrt(feature dim)
+  layers: [8, 12, 16, 20, 24]
+
+label_setup: ordinal
+
+regression:
+  target: lpips
+  lpips_file: data/processed/lpips.csv
+  continuous_classes: [light_ai, heavy_ai]
+  fixed_targets: {real: 0.0, vae_only: 0.0}
+
+filters:
+  drop_failed_checks: true
+  require_all_classes: true
+sampling:
+  one_per_class: true
+
+seed: 0
+epochs: 10
+batch_size: 32
+lr: 1.0e-3               # higher than the ResNets since only the linear head trains
+weight_decay: 1.0e-4
+num_workers: 4
+out_root: results

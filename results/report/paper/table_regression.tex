@@ -1,0 +1,15 @@
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{SD 1.5 test} & \multicolumn{2}{c}{SDXL (held out)} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Detector & MAE & Spearman & MAE & Spearman \\
+\midrule
+Predict the mean & 0.136 & -- & -- & -- \\
+RGB ResNet-50 & 0.100 & 0.55 & 0.110 & 0.51 \\
+DCT ResNet-50 & 0.127 & 0.16 & -- & -- \\
+High-pass ResNet-50 & 0.106 & 0.46 & 0.116 & 0.40 \\
+High-pass ResNet-50 (init. from ordinal) & 0.092 & 0.61 & 0.107 & 0.44 \\
+CLIP probe, final embedding & 0.108 & 0.52 & 0.103 & 0.55 \\
+CLIP probe, blocks 8--24 & 0.103 & 0.63 & 0.104 & 0.65 \\
+\bottomrule
+\end{tabular}

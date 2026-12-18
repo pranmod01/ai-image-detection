@@ -1,0 +1,17 @@
+run,set,class,n,mean_pred,mean_true
+clip_probe_regression,test,classical,740,0.06431363030746351,0.047045135135135134
+clip_probe_regression,test,heavy_ai,1480,0.21494910661385133,0.3817206081081081
+clip_probe_regression,test,light_ai,1439,0.12478034671937457,0.12209624739402364
+clip_probe_regression,test,real,740,0.061921892359783785,0.0
+clip_probe_regression,test,vae_only,740,0.09100089514918919,0.03616891891891892
+clip_probe_regression,heldout_sdxl,heavy_ai,1480,0.19692051556633786,0.30576648648648647
+clip_probe_regression,heldout_sdxl,light_ai,740,0.1099254920395946,0.08941905405405406
+clip_probe_regression,heldout_sdxl,vae_only,740,0.06961166139098325,0.010217162162162162
+clip_probe_layers_regression,test,classical,740,0.037704429987864864,0.047045135135135134
+clip_probe_layers_regression,test,heavy_ai,1480,0.298154565684054,0.3817206081081081
+clip_probe_layers_regression,test,light_ai,1439,0.12272579968962474,0.12209624739402364
+clip_probe_layers_regression,test,real,740,0.0200335907975,0.0
+clip_probe_layers_regression,test,vae_only,740,0.09136230803827027,0.03616891891891892
+clip_probe_layers_regression,heldout_sdxl,heavy_ai,1480,0.2428172854822973,0.30576648648648647
+clip_probe_layers_regression,heldout_sdxl,light_ai,740,0.1218938078768919,0.08941905405405406
+clip_probe_layers_regression,heldout_sdxl,vae_only,740,0.029423336120027028,0.010217162162162162

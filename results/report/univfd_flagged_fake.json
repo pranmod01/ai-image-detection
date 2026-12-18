@@ -1,0 +1,14 @@
+{
+ "test": {
+  "classical": 0.008,
+  "heavy_ai": 0.021,
+  "light_ai": 0.02,
+  "real": 0.008,
+  "vae_only": 0.015
+ },
+ "heldout_sdxl": {
+  "heavy_ai": 0.015,
+  "light_ai": 0.015,
+  "vae_only": 0.008
+ }
+}

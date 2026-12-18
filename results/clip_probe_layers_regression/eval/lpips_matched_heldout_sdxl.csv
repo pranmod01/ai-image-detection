@@ -1,0 +1,9 @@
+edit_type,sample,n_in_distribution,mean_lpips_in_distribution,mean_level_score_in_distribution,auroc_vs_real_in_distribution,n_heldout,mean_lpips_heldout,mean_level_score_heldout,auroc_vs_real_heldout,gap_auroc_vs_real,gap_mean_level_score
+img2img,all images,1480,0.3105,0.2539,0.875,1480,0.242,0.2181,0.8549,0.0201,0.0357
+img2img,lpips matched,1091,0.2675,0.2359,0.8631,1091,0.2652,0.2252,0.8626,0.0005,0.0108
+inpaint,all images,740,0.2735,0.2226,0.8927,740,0.217,0.1713,0.827,0.0657,0.0514
+inpaint,lpips matched,550,0.2413,0.2079,0.8806,550,0.2362,0.1763,0.8378,0.0428,0.0317
+vae,all images,740,0.0362,0.0914,0.6814,740,0.0102,0.0294,0.5257,0.1558,0.0619
+vae,lpips matched,361,0.0209,0.0857,0.6629,361,0.0131,0.0287,0.5256,0.1373,0.057
+all,all images,2960,0.2327,0.2054,0.831,2960,0.1778,0.1592,0.7656,0.0654,0.0462
+all,lpips matched,2002,0.2158,0.2011,0.8318,2002,0.2118,0.1763,0.795,0.0368,0.0248

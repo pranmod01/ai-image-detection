@@ -1,0 +1,28 @@
+{
+ "run": "clip_probe_layers_regression",
+ "model": "clip_probe",
+ "kind": "regression",
+ "n": 5139,
+ "classes": {
+  "heavy_ai": 1480,
+  "light_ai": 1439,
+  "real": 740,
+  "classical": 740,
+  "vae_only": 740
+ },
+ "mae": 0.10287217352703638,
+ "rmse": 0.13212144699460757,
+ "spearman_target": 0.6264262155043738,
+ "auroc_ai_vs_not": 0.7964951286350577,
+ "auroc_edited": 0.7666518189023304,
+ "spearman_level": 0.629279508119432,
+ "spearman_lpips": 0.6264262155043738,
+ "spearman_lpips_edited": 0.6073875435898192,
+ "vae_control": {
+  "n_real": 740,
+  "n_vae": 740,
+  "auroc_real_vs_vae": 0.6814371804236669,
+  "mean_level_score_real": 0.020033590797499997,
+  "mean_level_score_vae": 0.09136230803827027
+ }
+}

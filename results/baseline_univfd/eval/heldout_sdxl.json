@@ -1,0 +1,45 @@
+{
+ "run": "baseline_univfd",
+ "model": "univfd",
+ "kind": "score",
+ "in_distribution": {
+  "n": 3700,
+  "classes": {
+   "heavy_ai": 1480,
+   "real": 740,
+   "vae_only": 740,
+   "light_ai": 740
+  },
+  "auroc_ai_vs_not": 0.6467188641344047,
+  "auroc_edited": 0.6467188641344047,
+  "spearman_level": 0.2633343184378461,
+  "spearman_lpips": 0.2702363499784817,
+  "spearman_lpips_edited": 0.2019809669378907
+ },
+ "heldout": {
+  "n": 3700,
+  "classes": {
+   "heavy_ai": 1480,
+   "real": 740,
+   "vae_only": 740,
+   "light_ai": 740
+  },
+  "auroc_ai_vs_not": 0.5522196859021183,
+  "auroc_edited": 0.5522196859021183,
+  "spearman_level": 0.13457120289857655,
+  "spearman_lpips": 0.1351804243735992,
+  "spearman_lpips_edited": 0.1318412049246974
+ },
+ "vae_control": {
+  "n_real": 740,
+  "n_vae": 740,
+  "auroc_real_vs_vae": 0.5072753834915997,
+  "mean_level_score_real": -7.613583966837838,
+  "mean_level_score_vae": -7.550479596383783
+ },
+ "gap": {
+  "auroc_edited": 0.09449917823228637,
+  "spearman_level": 0.12876311553926956,
+  "auroc_ai_vs_not": 0.09449917823228637
+ }
+}

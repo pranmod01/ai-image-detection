@@ -1,0 +1,25 @@
+{
+ "run": "baseline_univfd",
+ "model": "univfd",
+ "kind": "score",
+ "n": 5139,
+ "classes": {
+  "heavy_ai": 1480,
+  "light_ai": 1439,
+  "real": 740,
+  "classical": 740,
+  "vae_only": 740
+ },
+ "auroc_ai_vs_not": 0.6368323570906245,
+ "auroc_edited": 0.629529438508752,
+ "spearman_level": 0.2557803547982185,
+ "spearman_lpips": 0.2622937805859503,
+ "spearman_lpips_edited": 0.22746021936946215,
+ "vae_control": {
+  "n_real": 740,
+  "n_vae": 740,
+  "auroc_real_vs_vae": 0.5409532505478452,
+  "mean_level_score_real": -7.613583966837838,
+  "mean_level_score_vae": -7.1851765070594595
+ }
+}

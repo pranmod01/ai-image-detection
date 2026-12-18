@@ -1,0 +1,16 @@
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{SD 1.5 test} & \multicolumn{3}{c}{SDXL (held out)} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Detector & Acc. (\%) & AUROC & AI missed (\%) & Acc. (\%) & AUROC & AI missed (\%) \\
+\midrule
+RGB ResNet-50 & 65.8 & 0.933 & 3.6 & 26.3 & 0.676 & 62.9 \\
+DCT ResNet-50 & 29.0 & 0.689 & 16.5 & -- & -- & -- \\
+Block-DCT ResNet-50 (aug) & 47.8 & 0.857 & 10.7 & -- & -- & -- \\
+High-pass ResNet-50 (aug) & 61.7 & 0.922 & 3.6 & 30.2 & 0.696 & 58.1 \\
+CLIP probe, final embedding & 44.1 & 0.823 & 14.2 & 28.4 & 0.641 & 36.7 \\
+CLIP probe, center crop & 43.5 & 0.794 & 16.8 & 29.5 & 0.628 & 31.8 \\
+CLIP probe, blocks 8--24 & 72.6 & 0.959 & 2.5 & 31.1 & 0.740 & 47.2 \\
+UnivFD (off the shelf) & -- & 0.630 & 98.1 & -- & 0.552 & 98.8 \\
+\bottomrule
+\end{tabular}

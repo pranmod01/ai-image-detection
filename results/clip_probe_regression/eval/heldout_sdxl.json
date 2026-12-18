@@ -1,0 +1,51 @@
+{
+ "run": "clip_probe_regression",
+ "model": "clip_probe",
+ "kind": "regression",
+ "in_distribution": {
+  "n": 3700,
+  "classes": {
+   "heavy_ai": 1480,
+   "real": 740,
+   "vae_only": 740,
+   "light_ai": 740
+  },
+  "mae": 0.12096673133680541,
+  "rmse": 0.15852690317496135,
+  "spearman_target": 0.5954233315482171,
+  "auroc_ai_vs_not": 0.7693672388604822,
+  "auroc_edited": 0.7693672388604822,
+  "spearman_level": 0.5632699223698805,
+  "spearman_lpips": 0.5954233315482171,
+  "spearman_lpips_edited": 0.5477378500503955
+ },
+ "heldout": {
+  "n": 3700,
+  "classes": {
+   "heavy_ai": 1480,
+   "real": 740,
+   "vae_only": 740,
+   "light_ai": 740
+  },
+  "mae": 0.10344115717668984,
+  "rmse": 0.13301161929040145,
+  "spearman_target": 0.5511922786829213,
+  "auroc_ai_vs_not": 0.7170699415631848,
+  "auroc_edited": 0.7170699415631848,
+  "spearman_level": 0.5208401728549615,
+  "spearman_lpips": 0.5511922786829213,
+  "spearman_lpips_edited": 0.5457012294130845
+ },
+ "vae_control": {
+  "n_real": 740,
+  "n_vae": 740,
+  "auroc_real_vs_vae": 0.5282669831994157,
+  "mean_level_score_real": 0.06192189235978378,
+  "mean_level_score_vae": 0.06961166139098325
+ },
+ "gap": {
+  "auroc_edited": 0.052297297297297374,
+  "spearman_level": 0.04242974951491896,
+  "auroc_ai_vs_not": 0.052297297297297374
+ }
+}
